@@ -1,0 +1,67 @@
+[
+  {
+    "phase": 1,
+    "title": "Platform foundation",
+    "summary": "All applications, shared infrastructure, introductory demonstrations and future catalogue."
+  },
+  {
+    "phase": 2,
+    "title": "Physics, Light and Spacetime",
+    "summary": "Motion and fields, geometrical and wave optics, and relativistic reference frames."
+  },
+  {
+    "phase": 3,
+    "title": "Chemistry, Biology and Quantum",
+    "summary": "Molecular models, cellular systems, and quantum states."
+  },
+  {
+    "phase": 4,
+    "title": "Mechanical, Robotics and Architecture",
+    "summary": "Mechanisms, robot control, and architectural structures."
+  },
+  {
+    "phase": 5,
+    "title": "Fluid, Ocean and Weather",
+    "summary": "Flow, ocean dynamics, and atmospheric systems."
+  },
+  {
+    "phase": 6,
+    "title": "Cosmic, Earth and Ecosystem",
+    "summary": "Astronomy, planetary geology, and ecological systems."
+  },
+  {
+    "phase": 7,
+    "title": "Music and Illusion",
+    "summary": "Composition, classical pitch and tala laboratories, procedural illusions, and personal line-length trials."
+  },
+  {
+    "phase": 8,
+    "title": "Mathematics and AI",
+    "summary": "MATHVERSE visualization and creative tools, local neural training, vision, attention, and reinforcement learning."
+  },
+  {
+    "phase": 9,
+    "title": "Advanced builders",
+    "summary": "Scientific editors, creative tools, and cross-studio integration."
+  },
+  {
+    "phase": 10,
+    "title": "Production readiness",
+    "summary": "Scientific validation, testing, performance, SEO, mobile refinement and deployment."
+  },
+  {
+    "phase": 11,
+    "title": "Studio expansion",
+    "summary": "Fifty new interactive experiments across all nineteen studios with concept-specific tasks and model verification."
+  },
+  {
+    "phase": 12,
+    "title": "Studio expansion II",
+    "summary": "Fifty more interactive investigations across all nineteen studios, from quantitative instruments to spatial mechanisms and perceptual comparisons."
+  },
+  {
+    "phase": 13,
+    "title": "Studio expansion III",
+    "summary": "Fifty original interactive investigations across all nineteen studios, with parameter-driven explanations, measurements, and spatial models where they clarify the mechanism."
+  }
+]

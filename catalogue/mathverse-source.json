@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "venus-rose",
+    "name": "Rose of Venus",
+    "category": "Planetary Studio",
+    "description": "Connect simultaneous positions on idealized circular Earth and Venus orbits and watch a fivefold pattern emerge.",
+    "formula": "x=r\\cos(2\\pi t/T+\\phi),\\quad y=r\\sin(2\\pi t/T+\\phi)",
+    "route": "/experiment/venus-rose",
+    "dimension": 2
+  },
+  {
+    "slug": "planetary-stitching",
+    "name": "Planetary Curve Stitching",
+    "category": "Planetary Studio",
+    "description": "Switch from a Sun-centered view to a planet-centered view and see how the same pair traces a different path.",
+    "formula": "\\begin{gathered}\\mathbf p_i^{(F)}(t)=\\mathbf p_i(t)-\\mathbf p_F(t)\\\\\\mathbf L_F(s,t)=(1-s)\\mathbf p_A^{(F)}(t)+s\\mathbf p_B^{(F)}(t),\\quad 0\\le s\\le1\\end{gathered}",
+    "route": "/experiment/planetary-stitching",
+    "dimension": 2
+  },
+  {
+    "slug": "planetary-mandala",
+    "name": "Multi-Planet Mandala",
+    "category": "Planetary Studio",
+    "description": "Switch from a chain to all-pairs links or Sun-centered spokes and watch the same planets draw different patterns.",
+    "formula": "\\mathbf p_i(t)=r_i(\\cos(\\omega_i t+\\phi_i),\\sin(\\omega_i t+\\phi_i))",
+    "route": "/experiment/planetary-mandala",
+    "dimension": 2
+  },
+  {
+    "slug": "orbital-resonance",
+    "name": "Orbital Resonance",
+    "category": "Planetary Studio",
+    "description": "Compare an exact 13:8 period ratio with measured Earth–Venus periods and see how the pattern drifts over time.",
+    "formula": "T_{\\rm syn}=\\left|1/T_A-1/T_B\\right|^{-1}",
+    "route": "/experiment/orbital-resonance",
+    "dimension": 2
+  },
+  {
+    "slug": "binary-stars",
+    "name": "Binary Star System",
+    "category": "Planetary Studio",
+    "description": "Change one star’s mass and see how the two paths around their shared center of mass change.",
+    "formula": "\\mathbf a_i=G\\sum_{j\\ne i}m_j\\frac{\\mathbf r_j-\\mathbf r_i}{(|\\mathbf r_j-\\mathbf r_i|^2+\\epsilon^2)^{3/2}}",
+    "route": "/experiment/binary-stars",
+    "dimension": 2
+  },
+  {
+    "slug": "three-body",
+    "name": "Three-Body Problem",
+    "category": "Planetary Studio",
+    "description": "Nudge a body’s starting velocity and watch its path depart from the approximate figure eight.",
+    "formula": "\\mathbf a_i=G\\sum_{j\\ne i}m_j\\frac{\\mathbf r_j-\\mathbf r_i}{(|\\mathbf r_j-\\mathbf r_i|^2+\\epsilon^2)^{3/2}}",
+    "route": "/experiment/three-body",
+    "dimension": 2
+  },
+  {
+    "slug": "kepler-orbits",
+    "name": "Kepler’s Elliptical Orbits",
+    "category": "Planetary Studio",
+    "description": "Watch the planet speed up near the focus and slow down farther away as it sweeps equal areas in equal times.",
+    "formula": "M=E-e\\sin E,\\quad x=a(\\cos E-e),\\quad y=a\\sqrt{1-e^2}\\sin E",
+    "route": "/experiment/kepler-orbits",
+    "dimension": 2
+  },
+  {
+    "slug": "epicyclic-motion",
+    "name": "Epicyclic Planetary Motion",
+    "category": "Planetary Studio",
+    "description": "Adjust the smaller circle’s speed and see when the plotted path loops backward.",
+    "formula": "z(t)=R e^{i\\omega t}+r e^{i(\\nu t+\\phi)}",
+    "route": "/experiment/epicyclic-motion",
+    "dimension": 2
+  },
+  {
+    "slug": "rose-curves",
+    "name": "Rose Curves",
+    "category": "Mathematical Curves",
+    "description": "Make petals bloom from a single polar equation.",
+    "formula": "r=a\\cos(k\\theta+\\phi)\\quad\\text{or}\\quad r=a\\sin(k\\theta+\\phi)",
+    "route": "/experiment/rose-curves",
+    "dimension": 2
+  },
+  {
+    "slug": "maurer-rose",
+    "name": "Maurer Rose",
+    "category": "Mathematical Curves",
+    "description": "Join widely separated samples of a polar rose with straight chords.",
+    "formula": "\\theta_j=jd\\pi/180,\\quad r_j=\\cos(n\\theta_j)",
+    "route": "/experiment/maurer-rose",
+    "dimension": 2
+  },
+  {
+    "slug": "butterfly-curve",
+    "name": "Butterfly Curve",
+    "category": "Mathematical Curves",
+    "description": "Trace the wings of Fay’s butterfly using a polar expression.",
+    "formula": "r=a\\bigl(e^{\\cos\\theta}-b\\cos(4\\theta)+\\sin^5(\\theta/12)\\bigr),\\quad x+iy=re^{i(\\theta+\\phi)}",
+    "route": "/experiment/butterfly-curve",
+    "dimension": 2
+  },
+  {
+    "slug": "lissajous",
+    "name": "Lissajous Curves",
+    "category": "Mathematical Curves",
+    "description": "Combine two perpendicular oscillations into one continuous trace.",
+    "formula": "x=A\\sin(at+\\delta),\\quad y=B\\sin(bt)",
+    "route": "/experiment/lissajous",
+    "dimension": 2
+  },
+  {
+    "slug": "harmonograph",
+    "name": "Harmonograph",
+    "category": "Mathematical Curves",
+    "description": "Watch independent damped oscillations draw a fading trajectory.",
+    "formula": "x=\\sum A_j e^{-d_jt}\\sin(f_jt+\\phi_j),\\quad y=\\sum B_j e^{-e_jt}\\sin(g_jt+\\psi_j)",
+    "route": "/experiment/harmonograph",
+    "dimension": 2
+  },
+  {
+    "slug": "cardioid",
+    "name": "Cardioid",
+    "category": "Mathematical Curves",
+    "description": "Trace a heart-shaped polar curve with a single cusp.",
+    "formula": "r=a(1-\\cos(\\theta-\\phi))",
+    "route": "/experiment/cardioid",
+    "dimension": 2
+  },
+  {
+    "slug": "limacon",
+    "name": "Limaçon",
+    "category": "Mathematical Curves",
+    "description": "Move through convex, dimpled, cusp, and inner-loop forms.",
+    "formula": "r=a+b\\cos\\theta",
+    "route": "/experiment/limacon",
+    "dimension": 2
+  },
+  {
+    "slug": "lemniscate",
+    "name": "Bernoulli Lemniscate",
+    "category": "Mathematical Curves",
+    "description": "Trace the two lobes of a Bernoulli figure eight.",
+    "formula": "r^2=a^2\\cos(2(\\theta-\\phi))",
+    "route": "/experiment/lemniscate",
+    "dimension": 2
+  },
+  {
+    "slug": "hypotrochoid",
+    "name": "Hypotrochoid",
+    "category": "Spirograph Studio",
+    "description": "Draw with a point attached to a circle rolling inside another circle.",
+    "formula": "x=(R-r)\\cos t+d\\cos((R-r)t/r),\\quad y=(R-r)\\sin t-d\\sin((R-r)t/r)",
+    "route": "/experiment/hypotrochoid",
+    "dimension": 2
+  },
+  {
+    "slug": "epitrochoid",
+    "name": "Epitrochoid",
+    "category": "Spirograph Studio",
+    "description": "Follow a pen on a circle rolling around the outside of a fixed circle.",
+    "formula": "x=(R+r)\\cos t-d\\cos((R+r)t/r),\\quad y=(R+r)\\sin t-d\\sin((R+r)t/r)",
+    "route": "/experiment/epitrochoid",
+    "dimension": 2
+  },
+  {
+    "slug": "hypocycloid",
+    "name": "Hypocycloid",
+    "category": "Spirograph Studio",
+    "description": "Put the pen on the inner rolling circle to form cusps.",
+    "formula": "z(t)=(R-r)e^{it}+r e^{-i(R-r)t/r}",
+    "route": "/experiment/hypocycloid",
+    "dimension": 2
+  },
+  {
+    "slug": "epicycloid",
+    "name": "Epicycloid",
+    "category": "Spirograph Studio",
+    "description": "Form cusps on the outside of a fixed circle.",
+    "formula": "z(t)=(R+r)e^{it}-r e^{i(R+r)t/r}",
+    "route": "/experiment/epicycloid",
+    "dimension": 2
+  },
+  {
+    "slug": "cycloid",
+    "name": "Cycloid",
+    "category": "Spirograph Studio",
+    "description": "Unroll a wheel along a straight track.",
+    "formula": "x=rt-d\\sin t,\\quad y=r-d\\cos t",
+    "route": "/experiment/cycloid",
+    "dimension": 2
+  },
+  {
+    "slug": "super-spirograph",
+    "name": "Super Spirograph",
+    "category": "Spirograph Studio",
+    "description": "Chain rotating vectors to generate intricate closed paths.",
+    "formula": "z(t)=\\sum_j r_j e^{i(f_jt+\\phi_j)}",
+    "route": "/experiment/super-spirograph",
+    "dimension": 2
+  },
+  {
+    "slug": "fourier-epicycles",
+    "name": "Fourier Epicycles",
+    "category": "Spirograph Studio",
+    "description": "Approximate a closed outline using rotating frequency components.",
+    "formula": "c_k=\\frac1N\\sum_{j=0}^{N-1}z_j e^{-2\\pi ikj/N},\\quad z(t)\\approx\\sum_{k\\in K}c_ke^{ikt}",
+    "route": "/experiment/fourier-epicycles",
+    "dimension": 2
+  },
+  {
+    "slug": "draw-with-circles",
+    "name": "Draw Anything Using Circles",
+    "category": "Spirograph Studio",
+    "description": "Sketch a shape on the canvas and reconstruct it with rotating circles.",
+    "formula": "c_k=\\frac1N\\sum_{j=0}^{N-1}z_je^{-2\\pi ikj/N},\\quad z(t)\\approx\\sum_{k\\in K}c_ke^{ikt}",
+    "route": "/experiment/draw-with-circles",
+    "dimension": 2
+  },
+  {
+    "slug": "mandelbrot",
+    "name": "Mandelbrot Set",
+    "category": "Fractal Universe",
+    "description": "Zoom into the boundary between bounded and escaping complex orbits.",
+    "formula": "z_{n+1}=z_n^2+c,\\quad z_0=0",
+    "route": "/experiment/mandelbrot",
+    "dimension": 2
+  },
+  {
+    "slug": "julia",
+    "name": "Julia Set",
+    "category": "Fractal Universe",
+    "description": "Change a complex constant to transform the connectedness of a fractal.",
+    "formula": "z_{n+1}=z_n^2+c,\\quad c=c_x+ic_y",
+    "route": "/experiment/julia",
+    "dimension": 2
+  },
+  {
+    "slug": "sierpinski",
+    "name": "Sierpiński Triangle",
+    "category": "Fractal Universe",
+    "description": "Repeatedly remove the central quarter of each triangle.",
+    "formula": "N=3^n,\\qquad A=A_0(3/4)^n,\\qquad D=\\log(3)/\\log(2)",
+    "route": "/experiment/sierpinski",
+    "dimension": 2
+  },
+  {
+    "slug": "koch",
+    "name": "Koch Snowflake",
+    "category": "Fractal Universe",
+    "description": "Replace each edge with four one-third-length segments.",
+    "formula": "N=3\\cdot4^n,\\quad P=P_0(4/3)^n,\\quad A=A_0(8/5-3(4/9)^n/5)",
+    "route": "/experiment/koch",
+    "dimension": 2
+  },
+  {
+    "slug": "barnsley-fern",
+    "name": "Barnsley Fern",
+    "category": "Fractal Universe",
+    "description": "Grow a fern by sampling four affine transformations.",
+    "formula": "\\mathbf p_{j+1}=A_i\\mathbf p_j+\\mathbf b_i,\\quad i\\sim(w_1,w_2,w_3,w_4)",
+    "route": "/experiment/barnsley-fern",
+    "dimension": 2
+  },
+  {
+    "slug": "fractal-tree",
+    "name": "Fractal Trees",
+    "category": "Fractal Universe",
+    "description": "Build branches recursively from one trunk.",
+    "formula": "L_{j+1}=rL_j,\\quad\\theta_{j+1}=\\theta_j+\\Delta\\theta+\\epsilon_j",
+    "route": "/experiment/fractal-tree",
+    "dimension": 2
+  },
+  {
+    "slug": "dragon-curve",
+    "name": "Heighway Dragon Curve",
+    "category": "Fractal Universe",
+    "description": "Unfold a self-similar path from a recursive sequence of right-angle turns.",
+    "formula": "S_{n+1}=S_n\\,R\\,\\operatorname{flip}(\\operatorname{reverse}(S_n)),\\quad N=2^n",
+    "route": "/experiment/dragon-curve",
+    "dimension": 2
+  },
+  {
+    "slug": "mandelbulb",
+    "name": "Mandelbulb",
+    "category": "Fractal Universe",
+    "description": "Explore a three-dimensional escape-time fractal from different angles.",
+    "formula": "\\mathbf z_{n+1}=\\operatorname{sphericalPower}_p(\\mathbf z_n)+\\mathbf c",
+    "route": "/experiment/mandelbulb",
+    "dimension": 3
+  },
+  {
+    "slug": "fibonacci",
+    "name": "Fibonacci Spiral",
+    "category": "Mathematics in Nature",
+    "description": "Assemble successive squares and connect their quarter-circle arcs.",
+    "formula": "F_n=F_{n-1}+F_{n-2}",
+    "route": "/nature/fibonacci",
+    "dimension": 2
+  },
+  {
+    "slug": "golden-ratio",
+    "name": "Golden Ratio Geometry",
+    "category": "Mathematics in Nature",
+    "description": "Construct golden figures and compare arbitrary rectangles with φ.",
+    "formula": "\\varphi=(1+\\sqrt5)/2\\qquad\\varphi^2=\\varphi+1",
+    "route": "/nature/golden-ratio",
+    "dimension": 2
+  },
+  {
+    "slug": "phyllotaxis",
+    "name": "Sunflower Phyllotaxis",
+    "category": "Mathematics in Nature",
+    "description": "Grow a seed head by sampling a square-root radial law.",
+    "formula": "r_n=c\\sqrt n,\\qquad\\theta_n=n\\alpha",
+    "route": "/nature/phyllotaxis",
+    "dimension": 2
+  },
+  {
+    "slug": "pinecone",
+    "name": "Pinecone Patterns",
+    "category": "Mathematics in Nature",
+    "description": "Place scales along a tapered surface and inspect their unwrapped coordinates.",
+    "formula": "\\theta_j=j\\alpha,\\quad r(s)=R\\sin^a(\\pi s),\\quad z=H(s-1/2)",
+    "route": "/nature/pinecone",
+    "dimension": 3
+  },
+  {
+    "slug": "logarithmic-spiral",
+    "name": "Logarithmic Spiral",
+    "category": "Mathematics in Nature",
+    "description": "Grow a spiral with a fixed radial multiplier per revolution.",
+    "formula": "r=a e^{b\\theta},\\quad r(\\theta+2\\pi)/r(\\theta)=e^{2\\pi b}",
+    "route": "/nature/logarithmic-spiral",
+    "dimension": 2
+  },
+  {
+    "slug": "archimedean-spiral",
+    "name": "Archimedean Spiral",
+    "category": "Mathematics in Nature",
+    "description": "Draw equally spaced coils and multiple offset arms.",
+    "formula": "r=a+\\Delta r\\,\\theta/(2\\pi)",
+    "route": "/nature/archimedean-spiral",
+    "dimension": 2
+  },
+  {
+    "slug": "seashell",
+    "name": "Seashell Geometry",
+    "category": "Mathematics in Nature",
+    "description": "Sweep a growing aperture around a coiled three-dimensional centerline.",
+    "formula": "\\begin{gathered}R=R_0 e^{g(u-U)},\\quad q=.30R(1+.07\\cos(ku)),\\quad b=v+\\tau u\\\\(x,y,z)=((R+q\\cos b)\\cos u,(R+q\\cos b)\\sin u,2h(u/U-1/2)+a q\\sin b)\\end{gathered}",
+    "route": "/nature/seashell",
+    "dimension": 3
+  },
+  {
+    "slug": "turing-patterns",
+    "name": "Turing Reaction–Diffusion",
+    "category": "Mathematics in Nature",
+    "description": "Grow spots and labyrinths using two interacting chemical fields.",
+    "formula": "u_t=D_u\\nabla^2u-uv^2+F(1-u),\\qquad v_t=D_v\\nabla^2v+uv^2-(F+k)v",
+    "route": "/nature/turing-patterns",
+    "dimension": 2
+  },
+  {
+    "slug": "modular-multiplication",
+    "name": "Modular Multiplication Circle",
+    "category": "Number Theory Visualizer",
+    "description": "Connect each residue to its modular product and inspect the cycles.",
+    "formula": "i\\mapsto ki\\pmod N",
+    "route": "/number-theory/modular-multiplication",
+    "dimension": 2
+  },
+  {
+    "slug": "ulam-spiral",
+    "name": "Ulam Prime Spiral",
+    "category": "Number Theory Visualizer",
+    "description": "Walk around a square spiral and reveal its prime-number cells.",
+    "formula": "p\\ \\text{prime}\\iff p\\in\\mathbb{Z}_{\\ge2}\\ \\text{and}\\ \\forall d\\in[2,\\sqrt p]\\cap\\mathbb{Z},\\ d\\nmid p",
+    "route": "/number-theory/ulam-spiral",
+    "dimension": 2
+  },
+  {
+    "slug": "pascal-triangle",
+    "name": "Pascal’s Triangle Art",
+    "category": "Number Theory Visualizer",
+    "description": "Build Pascal’s triangle by addition and color it by residue.",
+    "formula": "{n\\choose k}\\equiv {n-1\\choose k-1}+{n-1\\choose k}\\pmod m",
+    "route": "/number-theory/pascal-triangle",
+    "dimension": 2
+  },
+  {
+    "slug": "sacks-spiral",
+    "name": "Sacks Number Spiral",
+    "category": "Number Theory Visualizer",
+    "description": "Project integers onto a square-root spiral and highlight prime and polynomial strands.",
+    "formula": "r=\\sqrt n,\\qquad\\theta=2\\pi\\sqrt n",
+    "route": "/number-theory/sacks-spiral",
+    "dimension": 2
+  },
+  {
+    "slug": "collatz",
+    "name": "Collatz Conjecture Tree",
+    "category": "Number Theory Visualizer",
+    "description": "Follow trajectories, their shared branches and reverse predecessors.",
+    "formula": "T(n)=\\begin{cases}n/2&n\\text{ even}\\\\3n+1&n\\text{ odd}\\end{cases}",
+    "route": "/number-theory/collatz",
+    "dimension": 2
+  },
+  {
+    "slug": "modular-clock",
+    "name": "Modular Arithmetic Clock",
+    "category": "Number Theory Visualizer",
+    "description": "Animate repeated modular operations around a circle of residues.",
+    "formula": "x_{j+1}=(x_j\\circ a)\\bmod m",
+    "route": "/number-theory/modular-clock",
+    "dimension": 2
+  },
+  {
+    "slug": "times-table-mandala",
+    "name": "Times Table Mandala",
+    "category": "Number Theory Visualizer",
+    "description": "Compose independently rotated modular layers on concentric circles.",
+    "formula": "\\theta_{ij}=2\\pi i/N+\\phi_j,\\quad i\\mapsto k_j i\\bmod N",
+    "route": "/number-theory/times-table-mandala",
+    "dimension": 2
+  },
+  {
+    "slug": "polygon-string-art",
+    "name": "Polygon Curve Stitching",
+    "category": "Number Theory Visualizer",
+    "description": "Connect sampled polygon edges to construct nested string-art envelopes.",
+    "formula": "P_{j,s}=(1-s)V_j+sV_{j+1}",
+    "route": "/number-theory/polygon-string-art",
+    "dimension": 2
+  },
+  {
+    "slug": "chladni",
+    "name": "Chladni Figures",
+    "category": "Waves & Sound Lab",
+    "description": "Find standing-wave nodes and watch illustrative grains gather near them.",
+    "formula": "\\begin{gathered}F_{mn}^{\\rm square}=\\cos(m\\pi X/L)\\cos(n\\pi Y/L)-\\cos(n\\pi X/L)\\cos(m\\pi Y/L)\\\\F_{mn}^{\\rm disk}=\\cos(m\\pi r/L)\\cos(n\\theta),\\quad F=A[(1-b)F_{mn}+bF_{m+1,n}]\\end{gathered}",
+    "route": "/waves/chladni",
+    "dimension": 2
+  },
+  {
+    "slug": "cymatics",
+    "name": "Cymatics",
+    "category": "Waves & Sound Lab",
+    "description": "Animate a damped radial-angular field inside a selectable boundary.",
+    "formula": "u=Ae^{-dr}\\sum_{j=1}^{H}\\frac{\\cos(jkr)\\cos(j\\theta)\\cos(2\\pi jt+\\phi)}j",
+    "route": "/waves/cymatics",
+    "dimension": 2
+  },
+  {
+    "slug": "interference",
+    "name": "Wave Interference",
+    "category": "Waves & Sound Lab",
+    "description": "Move wave sources and compare instantaneous displacement, RMS displacement and low-amplitude contours.",
+    "formula": "u=\\sum_j A_j\\sin(2\\pi r_j/\\lambda_j-\\omega_j t+\\phi_j)",
+    "route": "/waves/interference",
+    "dimension": 2
+  },
+  {
+    "slug": "standing-waves",
+    "name": "Standing Waves",
+    "category": "Waves & Sound Lab",
+    "description": "Animate standing modes on a string or square membrane.",
+    "formula": "\\begin{gathered}u_{\\rm string}=A\\sin(n\\pi x/L)\\cos(2\\pi ft),\\quad f=nv/(2L)\\\\u_{\\rm membrane}=A\\sin(n\\pi x/L)\\sin(m\\pi y/L)\\cos(2\\pi ft),\\quad f=v\\sqrt{n^2+m^2}/(2L)\\end{gathered}",
+    "route": "/waves/standing-waves",
+    "dimension": 2
+  },
+  {
+    "slug": "fourier-series",
+    "name": "Fourier Series",
+    "category": "Waves & Sound Lab",
+    "description": "Reconstruct periodic signals from finite trigonometric sums.",
+    "formula": "s_H(x)=a_0+\\sum_{n=1}^H[a_n\\cos(nx)+b_n\\sin(nx)]",
+    "route": "/waves/fourier-series",
+    "dimension": 2
+  },
+  {
+    "slug": "moire",
+    "name": "Moiré Patterns",
+    "category": "Waves & Sound Lab",
+    "description": "Overlay repeating grids to reveal slowly varying fringes.",
+    "formula": "I(x)=\\frac{g_1(x)+\\alpha g_2(sR_\\theta x+d)}{1+\\alpha}",
+    "route": "/waves/moire",
+    "dimension": 2
+  },
+  {
+    "slug": "beat-frequency",
+    "name": "Beat Frequency",
+    "category": "Waves & Sound Lab",
+    "description": "Compare nearby tones, their sum and the amplitude envelope.",
+    "formula": "y=A_1\\sin(2\\pi f_1t)+A_2\\sin(2\\pi f_2t+\\phi),\\quad f_b=|f_1-f_2|",
+    "route": "/waves/beat-frequency",
+    "dimension": 2
+  },
+  {
+    "slug": "superposition",
+    "name": "Wave Superposition",
+    "category": "Waves & Sound Lab",
+    "description": "Combine configurable waves in a temporal graph or spatial section.",
+    "formula": "u(x,t)=\\sum_j A_j\\sin(2\\pi[x\\cos\\theta_j/\\lambda_j-f_jt]+\\phi_j)",
+    "route": "/waves/superposition",
+    "dimension": 2
+  },
+  {
+    "slug": "penrose",
+    "name": "Penrose Tiling",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Deflate a decagonal seed into Robinson triangles and Penrose rhombi.",
+    "formula": "P=A+(B-A)/\\varphi,\\qquad\\varphi=(1+\\sqrt5)/2",
+    "route": "/symmetry/penrose",
+    "dimension": 2
+  },
+  {
+    "slug": "voronoi",
+    "name": "Voronoi Diagrams",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Partition the plane by nearest site and examine the cells.",
+    "formula": "V_i=\\{x:\\|x-p_i\\|_2\\leq\\|x-p_j\\|_2\\quad\\forall j\\}",
+    "route": "/symmetry/voronoi",
+    "dimension": 2
+  },
+  {
+    "slug": "delaunay",
+    "name": "Delaunay Triangulation",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Triangulate a point set and inspect circumcircles and the Voronoi dual.",
+    "formula": "\\operatorname{int}(\\operatorname{circumdisk}(A,B,C))\\cap P=\\varnothing",
+    "route": "/symmetry/delaunay",
+    "dimension": 2
+  },
+  {
+    "slug": "islamic-geometry",
+    "name": "Islamic Geometric Patterns",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Construct original star-and-rosette arrangements using regular polygons.",
+    "formula": "z_j=Re^{2\\pi i j/n},\\quad z_j\\mapsto z_{(j+k)\\bmod n}",
+    "route": "/symmetry/islamic-geometry",
+    "dimension": 2
+  },
+  {
+    "slug": "kaleidoscope",
+    "name": "Kaleidoscope",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Replicate strokes across reflected and rotated sectors.",
+    "formula": "P_j=R_{2\\pi j/n}P,\\qquad P_j^*=R_{2\\pi j/n}\\sigma(P)",
+    "route": "/symmetry/kaleidoscope",
+    "dimension": 2
+  },
+  {
+    "slug": "regular-tiling",
+    "name": "Regular Tessellations",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Tile the plane with equilateral triangles, squares or regular hexagons.",
+    "formula": "\\alpha=(n-2)180^\\circ/n,\\qquad q\\alpha=360^\\circ",
+    "route": "/symmetry/regular-tiling",
+    "dimension": 2
+  },
+  {
+    "slug": "hyperbolic-tiling",
+    "name": "Hyperbolic Tiling",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Reflect a regular tile across disk geodesics in the Poincaré model.",
+    "formula": "(p-2)(q-2)>4,\\qquad\\angle P=2\\pi/q",
+    "route": "/symmetry/hyperbolic-tiling",
+    "dimension": 2
+  },
+  {
+    "slug": "truchet",
+    "name": "Truchet Tile Art",
+    "category": "Symmetry & Tessellation Studio",
+    "description": "Rotate seeded tiles to join arcs, diagonals and triangular regions.",
+    "formula": "T_{ij}=R_{\\pi b_{ij}/2}T,\\qquad b_{ij}\\in\\{0,1\\}",
+    "route": "/symmetry/truchet",
+    "dimension": 2
+  },
+  {
+    "slug": "lorenz",
+    "name": "Lorenz Attractor",
+    "category": "Chaos Explorer",
+    "description": "Integrate three coupled equations and compare nearby trajectories.",
+    "formula": "\\dot x=\\sigma(y-x),\\quad\\dot y=x(\\rho-z)-y,\\quad\\dot z=xy-\\beta z",
+    "route": "/chaos/lorenz",
+    "dimension": 3
+  },
+  {
+    "slug": "clifford",
+    "name": "Clifford Attractor",
+    "category": "Chaos Explorer",
+    "description": "Explore the density of a bounded, iterated trigonometric map.",
+    "formula": "x'=\\sin(ay)+c\\cos(ax),\\quad y'=\\sin(bx)+d\\cos(by)",
+    "route": "/chaos/clifford",
+    "dimension": 2
+  },
+  {
+    "slug": "rossler",
+    "name": "Rössler Attractor",
+    "category": "Chaos Explorer",
+    "description": "Follow a continuous spiral that folds into a nonlinear attractor.",
+    "formula": "\\dot x=-y-z,\\quad \\dot y=x+ay,\\quad \\dot z=b+z(x-c)",
+    "route": "/chaos/rossler",
+    "dimension": 3
+  },
+  {
+    "slug": "double-pendulum",
+    "name": "Double Pendulum",
+    "category": "Chaos Explorer",
+    "description": "Integrate two coupled pendulums and measure energy and separation.",
+    "formula": "M(\\theta)(\\ddot\\theta+\\gamma\\dot\\theta)=Q(\\theta,\\dot\\theta),\\qquad E=T+U",
+    "route": "/chaos/double-pendulum",
+    "dimension": 2
+  },
+  {
+    "slug": "logistic-map",
+    "name": "Logistic Map",
+    "category": "Chaos Explorer",
+    "description": "Trace fixed points, period doubling and a bifurcation diagram.",
+    "formula": "x_{n+1}=r x_n(1-x_n)",
+    "route": "/chaos/logistic-map",
+    "dimension": 2
+  },
+  {
+    "slug": "chaos-game",
+    "name": "Chaos Game",
+    "category": "Chaos Explorer",
+    "description": "Generate a fractal by jumping toward seeded polygon vertices.",
+    "formula": "P_{n+1}=(1-r)P_n+rV_n",
+    "route": "/chaos/chaos-game",
+    "dimension": 2
+  },
+  {
+    "slug": "game-of-life",
+    "name": "Conway’s Game of Life",
+    "category": "Chaos Explorer",
+    "description": "Draw cells and run local birth and survival rules on the grid.",
+    "formula": "B3/S23:\\quad x'=1\\iff (N=3)\\lor (x=1\\land N=2)",
+    "route": "/chaos/game-of-life",
+    "dimension": 2
+  },
+  {
+    "slug": "langtons-ant",
+    "name": "Langton’s Ant",
+    "category": "Chaos Explorer",
+    "description": "Follow an ant that turns, flips a cell, and advances by one grid step.",
+    "formula": "0\\mapsto R,1\\mapsto L;\\quad c\\leftarrow(c+1)\\bmod s",
+    "route": "/chaos/langtons-ant",
+    "dimension": 2
+  },
+  {
+    "slug": "mobius-strip",
+    "name": "Möbius Strip",
+    "category": "Advanced 3D Geometry",
+    "description": "Build a twisted band and follow its edges around the seam.",
+    "formula": "\\mathbf{x}=( (R+v\\cos(ku/2))\\cos u,(R+v\\cos(ku/2))\\sin u,v\\sin(ku/2))",
+    "route": "/geometry-3d/mobius-strip",
+    "dimension": 3
+  },
+  {
+    "slug": "klein-bottle",
+    "name": "Klein Bottle",
+    "category": "Advanced 3D Geometry",
+    "description": "Explore a figure-eight immersion with no boundary and a self-intersection in 3D.",
+    "formula": "\\begin{gathered}r=R+\\cos(u/2)\\sin v-\\sin(u/2)\\sin(2v)\\\\h=\\sin(u/2)\\sin v+\\cos(u/2)\\sin(2v)\\\\(x,y,z)=s(r\\cos u,r\\sin u,h)\\end{gathered}",
+    "route": "/geometry-3d/klein-bottle",
+    "dimension": 3
+  },
+  {
+    "slug": "torus-knot",
+    "name": "Torus Knot & Link",
+    "category": "Advanced 3D Geometry",
+    "description": "Sweep a tube along every component of a torus knot or link.",
+    "formula": "\\begin{gathered}d=\\gcd(p,q),\\quad u=pt/d,\\quad v_j=qt/d+2\\pi j/p\\\\\\mathbf{x}_j(t)=((R+r\\cos v_j)\\cos u,(R+r\\cos v_j)\\sin u,r\\sin v_j)\\end{gathered}",
+    "route": "/geometry-3d/torus-knot",
+    "dimension": 3
+  },
+  {
+    "slug": "platonic-solids",
+    "name": "Platonic Solids",
+    "category": "Advanced 3D Geometry",
+    "description": "Inspect the five regular convex solids and their true vertex, edge and face counts.",
+    "formula": "V-E+F=2",
+    "route": "/geometry-3d/platonic-solids",
+    "dimension": 3
+  },
+  {
+    "slug": "tesseract",
+    "name": "Tesseract / 4D Hypercube",
+    "category": "Advanced 3D Geometry",
+    "description": "Rotate a hypercube in six coordinate planes before projecting into 3D.",
+    "formula": "v\\in\\{-1,1\\}^4,\\quad (x,y,z)_{3D}=D(x,y,z)/(D-\\lambda w)",
+    "route": "/geometry-3d/tesseract",
+    "dimension": 3
+  },
+  {
+    "slug": "superformula-3d",
+    "name": "3D Superformula",
+    "category": "Advanced 3D Geometry",
+    "description": "Combine two superformula radii to generate supershapes.",
+    "formula": "r(\\phi)=[|\\cos(m\\phi/4)/a|^{n_2}+|\\sin(m\\phi/4)/b|^{n_3}]^{-1/n_1}",
+    "route": "/geometry-3d/superformula-3d",
+    "dimension": 3
+  },
+  {
+    "slug": "gyroid",
+    "name": "Gyroid Surface",
+    "category": "Advanced 3D Geometry",
+    "description": "Extract a periodic trigonometric isosurface using marching tetrahedra.",
+    "formula": "\\sin(kx)\\cos(ky)+\\sin(ky)\\cos(kz)+\\sin(kz)\\cos(kx)=c",
+    "route": "/geometry-3d/gyroid",
+    "dimension": 3
+  },
+  {
+    "slug": "lissajous-3d",
+    "name": "3D Lissajous Curves",
+    "category": "Advanced 3D Geometry",
+    "description": "Trace synchronized oscillators in three dimensions and inspect the resulting tube.",
+    "formula": "\\mathbf{x}(t)=(A\\sin(at+\\phi_x),B\\sin(bt+\\phi_y),C\\sin(ct+\\phi_z))",
+    "route": "/geometry-3d/lissajous-3d",
+    "dimension": 3
+  },
+  {
+    "slug": "precessing-orbit-rosettes",
+    "name": "Precessing Orbit Rosettes",
+    "category": "Planetary Studio",
+    "description": "Turn an ellipse through successive angles and find which rotations make a closed rosette.",
+    "formula": "r=\\frac{a(1-e^2)}{1+e\\cos f},\\qquad \\theta=f+\\frac{f}{2\\pi}\\Delta\\omega",
+    "route": "/planetary/precessing-orbit-rosettes",
+    "dimension": 2
+  },
+  {
+    "slug": "tidal-locking",
+    "name": "Tidal Locking",
+    "category": "Planetary Studio",
+    "description": "Follow the same surface marker from above the orbit and from the planet’s point of view.",
+    "formula": "\\phi_{\\rm visible}=\\phi_0+2\\pi(s-1)t\\,,\\quad s=P_{\\rm orbit}/P_{\\rm spin}",
+    "route": "/planetary/tidal-locking",
+    "dimension": 2
+  },
+  {
+    "slug": "analemma",
+    "name": "The Analemma",
+    "category": "Planetary Studio",
+    "description": "Plot the Sun at mean noon for a year and separate the effects of axial tilt and orbital eccentricity.",
+    "formula": "\\delta=\\arcsin(\\sin\\varepsilon\\sin\\lambda),\\qquad E_{\\rm time}=L-\\alpha",
+    "route": "/planetary/analemma",
+    "dimension": 2
+  },
+  {
+    "slug": "eclipse-shadow-lab",
+    "name": "Eclipse Shadow Lab",
+    "category": "Planetary Studio",
+    "description": "Follow the Moon through a new moon or a full orbit and watch the solar shadow cross or miss Earth.",
+    "formula": "\\alpha_{\\rm Moon}=\\arcsin(R_{\\rm Moon}/d),\\qquad \\alpha_{\\rm Sun}\\approx 0.267^\\circ",
+    "route": "/planetary/eclipse-shadow-lab",
+    "dimension": 2
+  },
+  {
+    "slug": "venus-transits",
+    "name": "When Does Venus Transit?",
+    "category": "Planetary Studio",
+    "description": "Step through inferior conjunctions and see which projected paths actually cross the solar disk.",
+    "formula": "\\tan\\beta=\\frac{z_{\\rm Venus}}{\\sqrt{x_{\\rm obs}^2+y_{\\rm obs}^2}}",
+    "route": "/planetary/venus-transits",
+    "dimension": 2
+  },
+  {
+    "slug": "lagrange-point-contours",
+    "name": "Lagrange Point Contours",
+    "category": "Planetary Studio",
+    "description": "Change the mass ratio, find the five equilibrium points and nudge a test particle near one.",
+    "formula": "\\Omega=\\frac{x^2+y^2}{2}+\\frac{1-\\mu}{r_1}+\\frac{\\mu}{r_2},\\qquad \\nabla\\Omega=0",
+    "route": "/planetary/lagrange-point-contours",
+    "dimension": 2
+  },
+  {
+    "slug": "asteroid-belt-resonance-gaps",
+    "name": "Asteroid Belt Resonance Gaps",
+    "category": "Planetary Studio",
+    "description": "Fast-forward a seeded asteroid belt and compare the remaining orbits with the 3:1 and 5:2 resonances.",
+    "formula": "a_{m:n}=a_J(n/m)^{2/3},\\qquad a=\\left(2/r-v^2/GM_\\odot\\right)^{-1}",
+    "route": "/planetary/asteroid-belt-resonance-gaps",
+    "dimension": 2
+  },
+  {
+    "slug": "planetary-transfer-windows",
+    "name": "Planet-to-Planet Transfer Windows",
+    "category": "Planetary Studio",
+    "description": "Choose when to depart and see whether a Hohmann transfer arrives alongside its target planet.",
+    "formula": "a_t=(r_1+r_2)/2,\\qquad t_t=\\pi\\sqrt{a_t^3/GM},\\qquad \\phi=\\pi-n_2t_t",
+    "route": "/planetary/planetary-transfer-windows",
+    "dimension": 2
+  },
+  {
+    "slug": "gravity-assist-explorer",
+    "name": "Gravity Assist Explorer",
+    "category": "Planetary Studio",
+    "description": "Bend a flyby around a moving planet and compare incoming and outgoing velocity in two reference frames.",
+    "formula": "\\delta=2\\arctan\\left(\\frac{GM}{|b|v_\\infty^2}\\right),\\qquad \\mathbf v_\\odot=\\mathbf v_\\infty+\\mathbf v_p",
+    "route": "/planetary/gravity-assist-explorer",
+    "dimension": 2
+  },
+  {
+    "slug": "exoplanet-transit-light-curves",
+    "name": "Exoplanet Transit Light Curves",
+    "category": "Planetary Studio",
+    "description": "Watch a planet cross a star and see how the size and path of the planet shape the brightness dip.",
+    "formula": "F=1-\\frac{A_{\\rm overlap}(R_\\star,R_p,d)}{\\pi R_\\star^2}",
+    "route": "/planetary/exoplanet-transit-light-curves",
+    "dimension": 2
+  }
+]

@@ -1,0 +1,1862 @@
+[
+  {
+    "id": "11.33",
+    "studioId": 11,
+    "slug": "impossible-cube-alignment",
+    "name": "Impossible cube alignment"
+  },
+  {
+    "id": "11.34",
+    "studioId": 11,
+    "slug": "wundt-bending-lines",
+    "name": "Wundt bending lines"
+  },
+  {
+    "id": "11.35",
+    "studioId": 11,
+    "slug": "cornsweet-edge",
+    "name": "Cornsweet edge"
+  },
+  {
+    "id": "11.36",
+    "studioId": 11,
+    "slug": "color-afterimage-study",
+    "name": "Color afterimage study"
+  },
+  {
+    "id": "11.37",
+    "studioId": 11,
+    "slug": "linear-perspective-vanishing-points",
+    "name": "Linear perspective vanishing points"
+  },
+  {
+    "id": "11.38",
+    "studioId": 11,
+    "slug": "boring-young-old-portrait-geometry",
+    "name": "Boring young–old portrait geometry"
+  },
+  {
+    "id": "11.39",
+    "studioId": 11,
+    "slug": "rotating-snakes-pattern",
+    "name": "Rotating snakes pattern"
+  },
+  {
+    "id": "11.40",
+    "studioId": 11,
+    "slug": "closure-with-incomplete-contours",
+    "name": "Closure with incomplete contours"
+  },
+  {
+    "id": "11.41",
+    "studioId": 11,
+    "slug": "escher-like-waterfall-sightline",
+    "name": "Escher-like waterfall sightline"
+  },
+  {
+    "id": "11.42",
+    "studioId": 11,
+    "slug": "jastrow-arc-size-comparison",
+    "name": "Jastrow arc size comparison"
+  },
+  {
+    "id": "11.44",
+    "studioId": 11,
+    "slug": "color-constancy-under-illuminants",
+    "name": "Color constancy under illuminants"
+  },
+  {
+    "id": "11.45",
+    "studioId": 11,
+    "slug": "texture-gradient-depth",
+    "name": "Texture gradient depth"
+  },
+  {
+    "id": "11.46",
+    "studioId": 11,
+    "slug": "ambiguous-staircase",
+    "name": "Ambiguous staircase"
+  },
+  {
+    "id": "11.47",
+    "studioId": 11,
+    "slug": "pursuit-induced-fading",
+    "name": "Pursuit-induced fading"
+  },
+  {
+    "id": "11.48",
+    "studioId": 11,
+    "slug": "good-continuation-at-crossings",
+    "name": "Good continuation at crossings"
+  },
+  {
+    "id": "11.49",
+    "studioId": 11,
+    "slug": "anamorphic-floor-painting",
+    "name": "Anamorphic floor painting"
+  },
+  {
+    "id": "11.51",
+    "studioId": 11,
+    "slug": "scintillating-grid-intensity-control",
+    "name": "Scintillating grid intensity control"
+  },
+  {
+    "id": "11.52",
+    "studioId": 11,
+    "slug": "isoluminant-red-green-edges",
+    "name": "Isoluminant red–green edges"
+  },
+  {
+    "id": "11.53",
+    "studioId": 11,
+    "slug": "occlusion-ordering",
+    "name": "Occlusion ordering"
+  },
+  {
+    "id": "11.54",
+    "studioId": 11,
+    "slug": "concave-convex-relief",
+    "name": "Concave–convex relief"
+  },
+  {
+    "id": "11.55",
+    "studioId": 11,
+    "slug": "motion-aftereffect",
+    "name": "Motion aftereffect"
+  },
+  {
+    "id": "11.56",
+    "studioId": 11,
+    "slug": "camouflage-edge-disruption",
+    "name": "Camouflage edge disruption"
+  },
+  {
+    "id": "11.57",
+    "studioId": 11,
+    "slug": "mirror-anamorphosis",
+    "name": "Mirror anamorphosis"
+  },
+  {
+    "id": "11.58",
+    "studioId": 11,
+    "slug": "oppel-kundt-filled-space",
+    "name": "Oppel–Kundt filled space"
+  },
+  {
+    "id": "11.59",
+    "studioId": 11,
+    "slug": "benary-cross",
+    "name": "Benary cross"
+  },
+  {
+    "id": "11.60",
+    "studioId": 11,
+    "slug": "color-spreading-transparency",
+    "name": "Color-spreading transparency"
+  },
+  {
+    "id": "11.61",
+    "studioId": 11,
+    "slug": "shading-from-light-ambiguity",
+    "name": "Shading-from-light ambiguity"
+  },
+  {
+    "id": "11.62",
+    "studioId": 11,
+    "slug": "schroder-stairs",
+    "name": "Schröder stairs"
+  },
+  {
+    "id": "11.63",
+    "studioId": 11,
+    "slug": "enigma-illusion",
+    "name": "Enigma illusion"
+  },
+  {
+    "id": "11.64",
+    "studioId": 11,
+    "slug": "crowding-of-peripheral-letters",
+    "name": "Crowding of peripheral letters"
+  },
+  {
+    "id": "11.65",
+    "studioId": 11,
+    "slug": "orthographic-versus-perspective-ambiguity",
+    "name": "Orthographic versus perspective ambiguity"
+  },
+  {
+    "id": "11.67",
+    "studioId": 11,
+    "slug": "dungeon-illusion",
+    "name": "Dungeon illusion"
+  },
+  {
+    "id": "11.68",
+    "studioId": 11,
+    "slug": "shadow-color-mixing",
+    "name": "Shadow color mixing"
+  },
+  {
+    "id": "11.69",
+    "studioId": 11,
+    "slug": "reverspective-projection",
+    "name": "Reverspective projection"
+  },
+  {
+    "id": "11.70",
+    "studioId": 11,
+    "slug": "silhouette-rotation-ambiguity",
+    "name": "Silhouette rotation ambiguity"
+  },
+  {
+    "id": "11.71",
+    "studioId": 11,
+    "slug": "anorthoscopic-viewing",
+    "name": "Anorthoscopic viewing"
+  },
+  {
+    "id": "11.72",
+    "studioId": 11,
+    "slug": "change-blindness-with-a-blank",
+    "name": "Change blindness with a blank"
+  },
+  {
+    "id": "11.73",
+    "studioId": 11,
+    "slug": "impossible-fork-depth-layer",
+    "name": "Impossible fork depth layer"
+  },
+  {
+    "id": "11.74",
+    "studioId": 11,
+    "slug": "sander-parallelogram",
+    "name": "Sander parallelogram"
+  },
+  {
+    "id": "11.75",
+    "studioId": 11,
+    "slug": "craik-obrien-gradient-ramp",
+    "name": "Craik–O’Brien gradient ramp"
+  },
+  {
+    "id": "11.76",
+    "studioId": 11,
+    "slug": "chromostereopsis",
+    "name": "Chromostereopsis"
+  },
+  {
+    "id": "11.77",
+    "studioId": 11,
+    "slug": "size-constancy-corridor",
+    "name": "Size constancy corridor"
+  },
+  {
+    "id": "11.78",
+    "studioId": 11,
+    "slug": "spinning-dancer-cue-study",
+    "name": "Spinning dancer cue study"
+  },
+  {
+    "id": "11.79",
+    "studioId": 11,
+    "slug": "reverse-phi-sequence",
+    "name": "Reverse-phi sequence"
+  },
+  {
+    "id": "11.80",
+    "studioId": 11,
+    "slug": "inattentional-search",
+    "name": "Inattentional search"
+  },
+  {
+    "id": "11.81",
+    "studioId": 11,
+    "slug": "perspective-room-miniature",
+    "name": "Perspective room miniature"
+  },
+  {
+    "id": "11.82",
+    "studioId": 11,
+    "slug": "orbison-grid-warping",
+    "name": "Orbison grid warping"
+  },
+  {
+    "id": "11.83",
+    "studioId": 11,
+    "slug": "adelson-snake-illusion",
+    "name": "Adelson snake illusion"
+  },
+  {
+    "id": "11.84",
+    "studioId": 11,
+    "slug": "color-opponent-axes",
+    "name": "Color opponent axes"
+  },
+  {
+    "id": "11.85",
+    "studioId": 11,
+    "slug": "binocular-rivalry-concept",
+    "name": "Binocular rivalry concept"
+  },
+  {
+    "id": "11.86",
+    "studioId": 11,
+    "slug": "figure-ground-reversal",
+    "name": "Figure–ground reversal"
+  },
+  {
+    "id": "11.87",
+    "studioId": 11,
+    "slug": "wheel-aliasing",
+    "name": "Wheel aliasing"
+  },
+  {
+    "id": "11.88",
+    "studioId": 11,
+    "slug": "visual-search-set-size",
+    "name": "Visual search set size"
+  },
+  {
+    "id": "11.89",
+    "studioId": 11,
+    "slug": "view-specific-sculpture-alignment",
+    "name": "View-specific sculpture alignment"
+  },
+  {
+    "id": "11.90",
+    "studioId": 11,
+    "slug": "titchener-circles",
+    "name": "Titchener circles"
+  },
+  {
+    "id": "11.91",
+    "studioId": 11,
+    "slug": "glare-from-radial-gradients",
+    "name": "Glare from radial gradients"
+  },
+  {
+    "id": "11.92",
+    "studioId": 11,
+    "slug": "perceived-saturation-along-surrounds",
+    "name": "Perceived saturation along surrounds"
+  },
+  {
+    "id": "11.93",
+    "studioId": 11,
+    "slug": "pulfrich-delay-demonstration",
+    "name": "Pulfrich delay demonstration"
+  },
+  {
+    "id": "11.94",
+    "studioId": 11,
+    "slug": "bistable-plaid-motion",
+    "name": "Bistable plaid motion"
+  },
+  {
+    "id": "11.95",
+    "studioId": 11,
+    "slug": "plaid-aperture-problem",
+    "name": "Plaid aperture problem"
+  },
+  {
+    "id": "11.96",
+    "studioId": 11,
+    "slug": "tilt-aftereffect",
+    "name": "Tilt aftereffect"
+  },
+  {
+    "id": "11.97",
+    "studioId": 11,
+    "slug": "reversible-tunnel",
+    "name": "Reversible tunnel"
+  },
+  {
+    "id": "11.98",
+    "studioId": 11,
+    "slug": "muller-lyer-depth-cue-removal",
+    "name": "Müller-Lyer depth cue removal"
+  },
+  {
+    "id": "11.99",
+    "studioId": 11,
+    "slug": "brightness-constancy-with-scene-context",
+    "name": "Brightness constancy with scene context"
+  },
+  {
+    "id": "11.100",
+    "studioId": 11,
+    "slug": "two-color-checker-adaptation",
+    "name": "Two-color checker adaptation"
+  },
+  {
+    "id": "16.5",
+    "studioId": 16,
+    "slug": "occupancy-mapping",
+    "name": "Occupancy Mapping"
+  },
+  {
+    "id": "16.6",
+    "studioId": 16,
+    "slug": "kalman-localization",
+    "name": "Kalman Localization"
+  },
+  {
+    "id": "16.7",
+    "studioId": 16,
+    "slug": "trajectory-planning",
+    "name": "Trajectory Planning"
+  },
+  {
+    "id": "16.8",
+    "studioId": 16,
+    "slug": "grasp-stability",
+    "name": "Grasp Stability"
+  },
+  {
+    "id": "16.9",
+    "studioId": 16,
+    "slug": "sensor-fusion",
+    "name": "Sensor Fusion"
+  },
+  {
+    "id": "16.13",
+    "studioId": 16,
+    "slug": "joint-friction-compensation",
+    "name": "Joint friction compensation"
+  },
+  {
+    "id": "16.17",
+    "studioId": 16,
+    "slug": "mecanum-wheel-mixing",
+    "name": "Mecanum wheel mixing"
+  },
+  {
+    "id": "16.19",
+    "studioId": 16,
+    "slug": "state-feedback-pole-placement",
+    "name": "State feedback pole placement"
+  },
+  {
+    "id": "16.20",
+    "studioId": 16,
+    "slug": "point-cloud-outlier-rejection",
+    "name": "Point cloud outlier rejection"
+  },
+  {
+    "id": "16.22",
+    "studioId": 16,
+    "slug": "manipulator-singularity",
+    "name": "Manipulator singularity"
+  },
+  {
+    "id": "16.23",
+    "studioId": 16,
+    "slug": "omnidirectional-drive",
+    "name": "Omnidirectional drive"
+  },
+  {
+    "id": "16.24",
+    "studioId": 16,
+    "slug": "rapidly-exploring-random-trees",
+    "name": "Rapidly exploring random trees"
+  },
+  {
+    "id": "16.25",
+    "studioId": 16,
+    "slug": "lqr-cart-position",
+    "name": "LQR cart position"
+  },
+  {
+    "id": "16.26",
+    "studioId": 16,
+    "slug": "icp-rigid-registration",
+    "name": "ICP rigid registration"
+  },
+  {
+    "id": "16.27",
+    "studioId": 16,
+    "slug": "soft-gripper-curvature",
+    "name": "Soft gripper curvature"
+  },
+  {
+    "id": "16.28",
+    "studioId": 16,
+    "slug": "denavit-hartenberg-chain",
+    "name": "Denavit–Hartenberg chain"
+  },
+  {
+    "id": "16.29",
+    "studioId": 16,
+    "slug": "tracked-slip-steering",
+    "name": "Tracked slip steering"
+  },
+  {
+    "id": "16.30",
+    "studioId": 16,
+    "slug": "probabilistic-roadmap",
+    "name": "Probabilistic roadmap"
+  },
+  {
+    "id": "16.31",
+    "studioId": 16,
+    "slug": "motor-position-deadband",
+    "name": "Motor position deadband"
+  },
+  {
+    "id": "16.34",
+    "studioId": 16,
+    "slug": "tool-center-point-calibration",
+    "name": "Tool center point calibration"
+  },
+  {
+    "id": "16.35",
+    "studioId": 16,
+    "slug": "biped-center-of-pressure",
+    "name": "Biped center of pressure"
+  },
+  {
+    "id": "16.36",
+    "studioId": 16,
+    "slug": "configuration-space-obstacles",
+    "name": "Configuration-space obstacles"
+  },
+  {
+    "id": "16.37",
+    "studioId": 16,
+    "slug": "velocity-feedforward",
+    "name": "Velocity feedforward"
+  },
+  {
+    "id": "16.38",
+    "studioId": 16,
+    "slug": "pinhole-camera-coordinates",
+    "name": "Pinhole camera coordinates"
+  },
+  {
+    "id": "16.39",
+    "studioId": 16,
+    "slug": "end-effector-payload-torque",
+    "name": "End-effector payload torque"
+  },
+  {
+    "id": "16.41",
+    "studioId": 16,
+    "slug": "quadruped-gait-duty-factor",
+    "name": "Quadruped gait duty factor"
+  },
+  {
+    "id": "16.42",
+    "studioId": 16,
+    "slug": "visibility-graph",
+    "name": "Visibility graph"
+  },
+  {
+    "id": "16.43",
+    "studioId": 16,
+    "slug": "integral-windup",
+    "name": "Integral windup"
+  },
+  {
+    "id": "16.44",
+    "studioId": 16,
+    "slug": "apriltag-pose-geometry",
+    "name": "AprilTag pose geometry"
+  },
+  {
+    "id": "16.45",
+    "studioId": 16,
+    "slug": "robot-arm-collision-envelope",
+    "name": "Robot arm collision envelope"
+  },
+  {
+    "id": "16.46",
+    "studioId": 16,
+    "slug": "scara-reach-map",
+    "name": "SCARA reach map"
+  },
+  {
+    "id": "16.47",
+    "studioId": 16,
+    "slug": "self-balancing-cart",
+    "name": "Self-balancing cart"
+  },
+  {
+    "id": "16.48",
+    "studioId": 16,
+    "slug": "potential-field-local-minima",
+    "name": "Potential-field local minima"
+  },
+  {
+    "id": "16.49",
+    "studioId": 16,
+    "slug": "cascade-control-loops",
+    "name": "Cascade control loops"
+  },
+  {
+    "id": "16.51",
+    "studioId": 16,
+    "slug": "axis-backlash-and-repeatability",
+    "name": "Axis backlash and repeatability"
+  },
+  {
+    "id": "16.52",
+    "studioId": 16,
+    "slug": "delta-parallel-manipulator",
+    "name": "Delta parallel manipulator"
+  },
+  {
+    "id": "16.53",
+    "studioId": 16,
+    "slug": "hexapod-tripod-gait",
+    "name": "Hexapod tripod gait"
+  },
+  {
+    "id": "16.54",
+    "studioId": 16,
+    "slug": "dynamic-window-braking",
+    "name": "Dynamic window braking"
+  },
+  {
+    "id": "16.55",
+    "studioId": 16,
+    "slug": "torque-saturation",
+    "name": "Torque saturation"
+  },
+  {
+    "id": "16.56",
+    "studioId": 16,
+    "slug": "inertial-orientation-integration",
+    "name": "Inertial orientation integration"
+  },
+  {
+    "id": "16.58",
+    "studioId": 16,
+    "slug": "five-bar-planar-robot",
+    "name": "Five-bar planar robot"
+  },
+  {
+    "id": "16.59",
+    "studioId": 16,
+    "slug": "waypoint-following-with-pure-pursuit",
+    "name": "Waypoint following with pure pursuit"
+  },
+  {
+    "id": "16.60",
+    "studioId": 16,
+    "slug": "velocity-obstacles",
+    "name": "Velocity obstacles"
+  },
+  {
+    "id": "16.61",
+    "studioId": 16,
+    "slug": "impedance-and-compliance",
+    "name": "Impedance and compliance"
+  },
+  {
+    "id": "16.62",
+    "studioId": 16,
+    "slug": "encoder-quantization",
+    "name": "Encoder quantization"
+  },
+  {
+    "id": "16.63",
+    "studioId": 16,
+    "slug": "mobile-battery-run-time",
+    "name": "Mobile battery run time"
+  },
+  {
+    "id": "16.64",
+    "studioId": 16,
+    "slug": "stewart-platform-pose-range",
+    "name": "Stewart platform pose range"
+  },
+  {
+    "id": "16.65",
+    "studioId": 16,
+    "slug": "line-follower-steering",
+    "name": "Line follower steering"
+  },
+  {
+    "id": "16.66",
+    "studioId": 16,
+    "slug": "multi-robot-crossing-conflicts",
+    "name": "Multi-robot crossing conflicts"
+  },
+  {
+    "id": "16.67",
+    "studioId": 16,
+    "slug": "force-tracking-on-a-spring",
+    "name": "Force tracking on a spring"
+  },
+  {
+    "id": "16.68",
+    "studioId": 16,
+    "slug": "particle-filter-localization",
+    "name": "Particle-filter localization"
+  },
+  {
+    "id": "16.69",
+    "studioId": 16,
+    "slug": "workcell-cycle-timing",
+    "name": "Workcell cycle timing"
+  },
+  {
+    "id": "16.70",
+    "studioId": 16,
+    "slug": "quaternion-end-effector-rotation",
+    "name": "Quaternion end-effector rotation"
+  },
+  {
+    "id": "16.72",
+    "studioId": 16,
+    "slug": "spline-smoothing-with-clearance",
+    "name": "Spline smoothing with clearance"
+  },
+  {
+    "id": "16.73",
+    "studioId": 16,
+    "slug": "mpc-horizon-tradeoff",
+    "name": "MPC horizon tradeoff"
+  },
+  {
+    "id": "16.74",
+    "studioId": 16,
+    "slug": "bearing-only-triangulation",
+    "name": "Bearing-only triangulation"
+  },
+  {
+    "id": "16.75",
+    "studioId": 16,
+    "slug": "collision-avoidance-in-a-shared-workcell",
+    "name": "Collision avoidance in a shared workcell"
+  },
+  {
+    "id": "16.77",
+    "studioId": 16,
+    "slug": "drone-attitude-dynamics",
+    "name": "Drone attitude dynamics"
+  },
+  {
+    "id": "16.78",
+    "studioId": 16,
+    "slug": "coverage-path-planning",
+    "name": "Coverage path planning"
+  },
+  {
+    "id": "16.79",
+    "studioId": 16,
+    "slug": "command-latency-effects",
+    "name": "Command latency effects"
+  },
+  {
+    "id": "17.3",
+    "studioId": 17,
+    "slug": "principal-component-analysis",
+    "name": "Principal Component Analysis"
+  },
+  {
+    "id": "17.5",
+    "studioId": 17,
+    "slug": "decision-trees",
+    "name": "Decision Trees"
+  },
+  {
+    "id": "17.7",
+    "studioId": 17,
+    "slug": "convolution-filters",
+    "name": "Convolution Filters"
+  },
+  {
+    "id": "17.12",
+    "studioId": 17,
+    "slug": "hierarchical-clustering-dendrogram",
+    "name": "Hierarchical clustering dendrogram"
+  },
+  {
+    "id": "17.13",
+    "studioId": 17,
+    "slug": "recurrent-state-unrolling",
+    "name": "Recurrent state unrolling"
+  },
+  {
+    "id": "17.14",
+    "studioId": 17,
+    "slug": "confusion-matrix-by-threshold",
+    "name": "Confusion matrix by threshold"
+  },
+  {
+    "id": "17.15",
+    "studioId": 17,
+    "slug": "multi-armed-bandit-exploration",
+    "name": "Multi-armed bandit exploration"
+  },
+  {
+    "id": "17.16",
+    "studioId": 17,
+    "slug": "linear-classifier-geometry",
+    "name": "Linear classifier geometry"
+  },
+  {
+    "id": "17.17",
+    "studioId": 17,
+    "slug": "naive-bayes-toy-corpus",
+    "name": "Naive Bayes toy corpus"
+  },
+  {
+    "id": "17.18",
+    "studioId": 17,
+    "slug": "dbscan-neighborhood-radius",
+    "name": "DBSCAN neighborhood radius"
+  },
+  {
+    "id": "17.19",
+    "studioId": 17,
+    "slug": "vanishing-gradients",
+    "name": "Vanishing gradients"
+  },
+  {
+    "id": "17.20",
+    "studioId": 17,
+    "slug": "roc-curve-construction",
+    "name": "ROC curve construction"
+  },
+  {
+    "id": "17.22",
+    "studioId": 17,
+    "slug": "feature-scaling-effects",
+    "name": "Feature scaling effects"
+  },
+  {
+    "id": "17.23",
+    "studioId": 17,
+    "slug": "gaussian-discriminant-analysis",
+    "name": "Gaussian discriminant analysis"
+  },
+  {
+    "id": "17.24",
+    "studioId": 17,
+    "slug": "gaussian-mixture-em",
+    "name": "Gaussian mixture EM"
+  },
+  {
+    "id": "17.25",
+    "studioId": 17,
+    "slug": "batch-normalization-statistics",
+    "name": "Batch normalization statistics"
+  },
+  {
+    "id": "17.26",
+    "studioId": 17,
+    "slug": "precision-recall-tradeoff",
+    "name": "Precision–recall tradeoff"
+  },
+  {
+    "id": "17.27",
+    "studioId": 17,
+    "slug": "temporal-difference-targets",
+    "name": "Temporal difference targets"
+  },
+  {
+    "id": "17.28",
+    "studioId": 17,
+    "slug": "regularization-paths",
+    "name": "Regularization paths"
+  },
+  {
+    "id": "17.29",
+    "studioId": 17,
+    "slug": "random-forest-votes",
+    "name": "Random forest votes"
+  },
+  {
+    "id": "17.30",
+    "studioId": 17,
+    "slug": "spectral-clustering-similarity",
+    "name": "Spectral clustering similarity"
+  },
+  {
+    "id": "17.31",
+    "studioId": 17,
+    "slug": "dropout-ensemble-intuition",
+    "name": "Dropout ensemble intuition"
+  },
+  {
+    "id": "17.32",
+    "studioId": 17,
+    "slug": "permutation-importance",
+    "name": "Permutation importance"
+  },
+  {
+    "id": "17.33",
+    "studioId": 17,
+    "slug": "discount-factor-and-horizon",
+    "name": "Discount factor and horizon"
+  },
+  {
+    "id": "17.34",
+    "studioId": 17,
+    "slug": "bias-variance-decomposition",
+    "name": "Bias variance decomposition"
+  },
+  {
+    "id": "17.35",
+    "studioId": 17,
+    "slug": "boosted-stump-sequence",
+    "name": "Boosted stump sequence"
+  },
+  {
+    "id": "17.36",
+    "studioId": 17,
+    "slug": "t-sne-embedding-intuition",
+    "name": "t-SNE embedding intuition"
+  },
+  {
+    "id": "17.37",
+    "studioId": 17,
+    "slug": "residual-connections",
+    "name": "Residual connections"
+  },
+  {
+    "id": "17.38",
+    "studioId": 17,
+    "slug": "partial-dependence-curves",
+    "name": "Partial dependence curves"
+  },
+  {
+    "id": "17.39",
+    "studioId": 17,
+    "slug": "policy-iteration",
+    "name": "Policy iteration"
+  },
+  {
+    "id": "17.40",
+    "studioId": 17,
+    "slug": "train-validation-test-splits",
+    "name": "Train validation test splits"
+  },
+  {
+    "id": "17.41",
+    "studioId": 17,
+    "slug": "support-vector-margins",
+    "name": "Support vector margins"
+  },
+  {
+    "id": "17.42",
+    "studioId": 17,
+    "slug": "umap-neighborhood-continuity-concept",
+    "name": "UMAP neighborhood continuity concept"
+  },
+  {
+    "id": "17.43",
+    "studioId": 17,
+    "slug": "max-and-average-pooling",
+    "name": "Max and average pooling"
+  },
+  {
+    "id": "17.44",
+    "studioId": 17,
+    "slug": "occlusion-sensitivity-in-a-classifier",
+    "name": "Occlusion sensitivity in a classifier"
+  },
+  {
+    "id": "17.45",
+    "studioId": 17,
+    "slug": "value-iteration",
+    "name": "Value iteration"
+  },
+  {
+    "id": "17.46",
+    "studioId": 17,
+    "slug": "k-fold-cross-validation",
+    "name": "K-fold cross-validation"
+  },
+  {
+    "id": "17.47",
+    "studioId": 17,
+    "slug": "kernel-decision-functions",
+    "name": "Kernel decision functions"
+  },
+  {
+    "id": "17.48",
+    "studioId": 17,
+    "slug": "autoencoder-latent-interpolation",
+    "name": "Autoencoder latent interpolation"
+  },
+  {
+    "id": "17.49",
+    "studioId": 17,
+    "slug": "vision-transformer-patch-embedding",
+    "name": "Vision transformer patch embedding"
+  },
+  {
+    "id": "17.50",
+    "studioId": 17,
+    "slug": "dataset-shift-metrics",
+    "name": "Dataset shift metrics"
+  },
+  {
+    "id": "17.51",
+    "studioId": 17,
+    "slug": "monte-carlo-return-estimator",
+    "name": "Monte Carlo return estimator"
+  },
+  {
+    "id": "17.52",
+    "studioId": 17,
+    "slug": "early-stopping",
+    "name": "Early stopping"
+  },
+  {
+    "id": "17.54",
+    "studioId": 17,
+    "slug": "nonnegative-matrix-factorization",
+    "name": "Nonnegative matrix factorization"
+  },
+  {
+    "id": "17.55",
+    "studioId": 17,
+    "slug": "positional-encoding-waves",
+    "name": "Positional encoding waves"
+  },
+  {
+    "id": "17.56",
+    "studioId": 17,
+    "slug": "fairness-across-groups-in-toy-data",
+    "name": "Fairness across groups in toy data"
+  },
+  {
+    "id": "17.57",
+    "studioId": 17,
+    "slug": "reward-shaping-pitfalls",
+    "name": "Reward shaping pitfalls"
+  },
+  {
+    "id": "17.58",
+    "studioId": 17,
+    "slug": "loss-surfaces",
+    "name": "Loss surfaces"
+  },
+  {
+    "id": "17.59",
+    "studioId": 17,
+    "slug": "quantile-regression",
+    "name": "Quantile regression"
+  },
+  {
+    "id": "17.60",
+    "studioId": 17,
+    "slug": "anomaly-scores",
+    "name": "Anomaly scores"
+  },
+  {
+    "id": "17.61",
+    "studioId": 17,
+    "slug": "tokenization-by-byte-pair-merges",
+    "name": "Tokenization by byte-pair merges"
+  },
+  {
+    "id": "17.62",
+    "studioId": 17,
+    "slug": "counterfactual-perturbations",
+    "name": "Counterfactual perturbations"
+  },
+  {
+    "id": "17.63",
+    "studioId": 17,
+    "slug": "exploration-schedules",
+    "name": "Exploration schedules"
+  },
+  {
+    "id": "17.64",
+    "studioId": 17,
+    "slug": "class-imbalance-thresholds",
+    "name": "Class imbalance thresholds"
+  },
+  {
+    "id": "17.65",
+    "studioId": 17,
+    "slug": "polynomial-regression-overfit",
+    "name": "Polynomial regression overfit"
+  },
+  {
+    "id": "17.66",
+    "studioId": 17,
+    "slug": "independent-component-analysis",
+    "name": "Independent component analysis"
+  },
+  {
+    "id": "17.67",
+    "studioId": 17,
+    "slug": "embedding-similarity",
+    "name": "Embedding similarity"
+  },
+  {
+    "id": "17.68",
+    "studioId": 17,
+    "slug": "protected-attribute-leakage",
+    "name": "Protected attribute leakage"
+  },
+  {
+    "id": "17.69",
+    "studioId": 17,
+    "slug": "minimax-search",
+    "name": "Minimax search"
+  },
+  {
+    "id": "17.70",
+    "studioId": 17,
+    "slug": "calibration-diagrams",
+    "name": "Calibration diagrams"
+  },
+  {
+    "id": "17.71",
+    "studioId": 17,
+    "slug": "ridge-versus-lasso-sparsity",
+    "name": "Ridge versus lasso sparsity"
+  },
+  {
+    "id": "17.72",
+    "studioId": 17,
+    "slug": "self-organizing-maps",
+    "name": "Self-organizing maps"
+  },
+  {
+    "id": "17.73",
+    "studioId": 17,
+    "slug": "mixture-of-experts-routing",
+    "name": "Mixture of experts routing"
+  },
+  {
+    "id": "17.74",
+    "studioId": 17,
+    "slug": "label-noise-effects",
+    "name": "Label noise effects"
+  },
+  {
+    "id": "17.75",
+    "studioId": 17,
+    "slug": "monte-carlo-tree-search",
+    "name": "Monte Carlo tree search"
+  },
+  {
+    "id": "17.76",
+    "studioId": 17,
+    "slug": "learning-rate-schedule",
+    "name": "Learning rate schedule"
+  },
+  {
+    "id": "17.77",
+    "studioId": 17,
+    "slug": "residual-analysis",
+    "name": "Residual analysis"
+  },
+  {
+    "id": "17.78",
+    "studioId": 17,
+    "slug": "topic-proportions-in-toy-documents",
+    "name": "Topic proportions in toy documents"
+  },
+  {
+    "id": "17.80",
+    "studioId": 17,
+    "slug": "bootstrap-performance-intervals",
+    "name": "Bootstrap performance intervals"
+  },
+  {
+    "id": "18.4",
+    "studioId": 18,
+    "slug": "surface-upwelling",
+    "name": "Surface Upwelling"
+  },
+  {
+    "id": "18.5",
+    "studioId": 18,
+    "slug": "thermohaline-circulation",
+    "name": "Thermohaline Circulation"
+  },
+  {
+    "id": "18.6",
+    "studioId": 18,
+    "slug": "wave-shoaling",
+    "name": "Wave Shoaling"
+  },
+  {
+    "id": "18.7",
+    "studioId": 18,
+    "slug": "salinity-stratification",
+    "name": "Salinity Stratification"
+  },
+  {
+    "id": "18.8",
+    "studioId": 18,
+    "slug": "ekman-spiral",
+    "name": "Ekman Spiral"
+  },
+  {
+    "id": "18.9",
+    "studioId": 18,
+    "slug": "ocean-sound-channels",
+    "name": "Ocean Sound Channels"
+  },
+  {
+    "id": "18.10",
+    "studioId": 18,
+    "slug": "wind-fetch-and-wave-growth",
+    "name": "Wind fetch and wave growth"
+  },
+  {
+    "id": "18.11",
+    "studioId": 18,
+    "slug": "longshore-transport",
+    "name": "Longshore transport"
+  },
+  {
+    "id": "18.13",
+    "studioId": 18,
+    "slug": "seawater-equation-of-state-concept",
+    "name": "Seawater equation-of-state concept"
+  },
+  {
+    "id": "18.15",
+    "studioId": 18,
+    "slug": "plankton-light-and-nutrient-limitation",
+    "name": "Plankton light and nutrient limitation"
+  },
+  {
+    "id": "18.16",
+    "studioId": 18,
+    "slug": "wave-spectrum-and-significant-height",
+    "name": "Wave spectrum and significant height"
+  },
+  {
+    "id": "18.17",
+    "studioId": 18,
+    "slug": "rip-current-cells",
+    "name": "Rip current cells"
+  },
+  {
+    "id": "18.18",
+    "studioId": 18,
+    "slug": "rossby-wave-propagation",
+    "name": "Rossby wave propagation"
+  },
+  {
+    "id": "18.19",
+    "studioId": 18,
+    "slug": "sound-speed-profiles",
+    "name": "Sound speed profiles"
+  },
+  {
+    "id": "18.20",
+    "studioId": 18,
+    "slug": "tidal-constituent-interference",
+    "name": "Tidal constituent interference"
+  },
+  {
+    "id": "18.21",
+    "studioId": 18,
+    "slug": "diel-vertical-migration",
+    "name": "Diel vertical migration"
+  },
+  {
+    "id": "18.23",
+    "studioId": 18,
+    "slug": "tidal-inlet-exchange",
+    "name": "Tidal inlet exchange"
+  },
+  {
+    "id": "18.24",
+    "studioId": 18,
+    "slug": "wind-driven-sverdrup-transport",
+    "name": "Wind-driven Sverdrup transport"
+  },
+  {
+    "id": "18.25",
+    "studioId": 18,
+    "slug": "density-from-temperature-and-salinity",
+    "name": "Density from temperature and salinity"
+  },
+  {
+    "id": "18.26",
+    "studioId": 18,
+    "slug": "amphidromic-tidal-phase",
+    "name": "Amphidromic tidal phase"
+  },
+  {
+    "id": "18.27",
+    "studioId": 18,
+    "slug": "coral-bleaching-degree-heating-weeks",
+    "name": "Coral bleaching degree heating weeks"
+  },
+  {
+    "id": "18.29",
+    "studioId": 18,
+    "slug": "estuary-salt-wedge",
+    "name": "Estuary salt wedge"
+  },
+  {
+    "id": "18.30",
+    "studioId": 18,
+    "slug": "western-boundary-current-intensification",
+    "name": "Western boundary current intensification"
+  },
+  {
+    "id": "18.32",
+    "studioId": 18,
+    "slug": "shallow-water-tidal-asymmetry",
+    "name": "Shallow-water tidal asymmetry"
+  },
+  {
+    "id": "18.33",
+    "studioId": 18,
+    "slug": "marine-snow-particle-settling",
+    "name": "Marine snow particle settling"
+  },
+  {
+    "id": "18.34",
+    "studioId": 18,
+    "slug": "wave-diffraction-behind-a-breakwater",
+    "name": "Wave diffraction behind a breakwater"
+  },
+  {
+    "id": "18.35",
+    "studioId": 18,
+    "slug": "river-plume-spreading",
+    "name": "River plume spreading"
+  },
+  {
+    "id": "18.36",
+    "studioId": 18,
+    "slug": "mesoscale-eddy-tracking",
+    "name": "Mesoscale eddy tracking"
+  },
+  {
+    "id": "18.37",
+    "studioId": 18,
+    "slug": "argo-profile-interpolation",
+    "name": "Argo profile interpolation"
+  },
+  {
+    "id": "18.38",
+    "studioId": 18,
+    "slug": "storm-surge-setup",
+    "name": "Storm surge setup"
+  },
+  {
+    "id": "18.39",
+    "studioId": 18,
+    "slug": "sea-grass-exposure-to-currents",
+    "name": "Sea grass exposure to currents"
+  },
+  {
+    "id": "18.40",
+    "studioId": 18,
+    "slug": "breaking-wave-depth-ratio",
+    "name": "Breaking wave depth ratio"
+  },
+  {
+    "id": "18.41",
+    "studioId": 18,
+    "slug": "coastal-kelvin-waves",
+    "name": "Coastal Kelvin waves"
+  },
+  {
+    "id": "18.42",
+    "studioId": 18,
+    "slug": "equatorial-divergence",
+    "name": "Equatorial divergence"
+  },
+  {
+    "id": "18.43",
+    "studioId": 18,
+    "slug": "ocean-mixed-layer-heating",
+    "name": "Ocean mixed-layer heating"
+  },
+  {
+    "id": "18.44",
+    "studioId": 18,
+    "slug": "steric-sea-level-rise",
+    "name": "Steric sea-level rise"
+  },
+  {
+    "id": "18.45",
+    "studioId": 18,
+    "slug": "hypoxia-seasonal-cycle",
+    "name": "Hypoxia seasonal cycle"
+  },
+  {
+    "id": "18.46",
+    "studioId": 18,
+    "slug": "stokes-drift",
+    "name": "Stokes drift"
+  },
+  {
+    "id": "18.47",
+    "studioId": 18,
+    "slug": "shelf-break-fronts",
+    "name": "Shelf break fronts"
+  },
+  {
+    "id": "18.48",
+    "studioId": 18,
+    "slug": "mixed-layer-deepening",
+    "name": "Mixed-layer deepening"
+  },
+  {
+    "id": "18.49",
+    "studioId": 18,
+    "slug": "oxygen-minimum-zones",
+    "name": "Oxygen minimum zones"
+  },
+  {
+    "id": "18.50",
+    "studioId": 18,
+    "slug": "tide-gauge-datum-changes",
+    "name": "Tide gauge datum changes"
+  },
+  {
+    "id": "18.51",
+    "studioId": 18,
+    "slug": "upwelling-and-productivity",
+    "name": "Upwelling and productivity"
+  },
+  {
+    "id": "18.52",
+    "studioId": 18,
+    "slug": "rogue-wave-interference",
+    "name": "Rogue-wave interference"
+  },
+  {
+    "id": "18.53",
+    "studioId": 18,
+    "slug": "barrier-island-inlet-migration",
+    "name": "Barrier island inlet migration"
+  },
+  {
+    "id": "18.54",
+    "studioId": 18,
+    "slug": "langmuir-circulation",
+    "name": "Langmuir circulation"
+  },
+  {
+    "id": "18.55",
+    "studioId": 18,
+    "slug": "light-attenuation-with-depth",
+    "name": "Light attenuation with depth"
+  },
+  {
+    "id": "18.56",
+    "studioId": 18,
+    "slug": "wave-setup-versus-surge",
+    "name": "Wave setup versus surge"
+  },
+  {
+    "id": "18.57",
+    "studioId": 18,
+    "slug": "plastic-tracer-pathways",
+    "name": "Plastic tracer pathways"
+  },
+  {
+    "id": "18.58",
+    "studioId": 18,
+    "slug": "standing-harbor-seiche",
+    "name": "Standing harbor seiche"
+  },
+  {
+    "id": "18.59",
+    "studioId": 18,
+    "slug": "surf-zone-undertow",
+    "name": "Surf-zone undertow"
+  },
+  {
+    "id": "18.60",
+    "studioId": 18,
+    "slug": "bottom-ekman-transport",
+    "name": "Bottom Ekman transport"
+  },
+  {
+    "id": "19.4",
+    "studioId": 19,
+    "slug": "truss-force-diagram",
+    "name": "Truss Force Diagram"
+  },
+  {
+    "id": "19.5",
+    "studioId": 19,
+    "slug": "shell-buckling",
+    "name": "Shell Buckling"
+  },
+  {
+    "id": "19.6",
+    "studioId": 19,
+    "slug": "daylight-analysis",
+    "name": "Daylight Analysis"
+  },
+  {
+    "id": "19.7",
+    "studioId": 19,
+    "slug": "acoustic-diffusion",
+    "name": "Acoustic Diffusion"
+  },
+  {
+    "id": "19.8",
+    "studioId": 19,
+    "slug": "tensile-canopy",
+    "name": "Tensile Canopy"
+  },
+  {
+    "id": "19.10",
+    "studioId": 19,
+    "slug": "folded-plate-canopy",
+    "name": "Folded plate canopy"
+  },
+  {
+    "id": "19.12",
+    "studioId": 19,
+    "slug": "solar-exposure-over-seasons",
+    "name": "Solar exposure over seasons"
+  },
+  {
+    "id": "19.15",
+    "studioId": 19,
+    "slug": "contour-based-grading",
+    "name": "Contour-based grading"
+  },
+  {
+    "id": "19.16",
+    "studioId": 19,
+    "slug": "reciprocal-frame-geometry",
+    "name": "Reciprocal frame geometry"
+  },
+  {
+    "id": "19.17",
+    "studioId": 19,
+    "slug": "influence-line-for-a-moving-load",
+    "name": "Influence line for a moving load"
+  },
+  {
+    "id": "19.18",
+    "studioId": 19,
+    "slug": "daylight-factor-in-a-simplified-room",
+    "name": "Daylight factor in a simplified room"
+  },
+  {
+    "id": "19.19",
+    "studioId": 19,
+    "slug": "thermal-bridge-at-a-slab-edge",
+    "name": "Thermal bridge at a slab edge"
+  },
+  {
+    "id": "19.20",
+    "studioId": 19,
+    "slug": "view-corridor-isovist",
+    "name": "View corridor isovist"
+  },
+  {
+    "id": "19.21",
+    "studioId": 19,
+    "slug": "cut-and-fill-earthworks",
+    "name": "Cut and fill earthworks"
+  },
+  {
+    "id": "19.22",
+    "studioId": 19,
+    "slug": "geodesic-dome-subdivision",
+    "name": "Geodesic dome subdivision"
+  },
+  {
+    "id": "19.23",
+    "studioId": 19,
+    "slug": "continuous-beam-support-settlement",
+    "name": "Continuous beam support settlement"
+  },
+  {
+    "id": "19.25",
+    "studioId": 19,
+    "slug": "condensation-dew-point-in-a-wall",
+    "name": "Condensation dew point in a wall"
+  },
+  {
+    "id": "19.26",
+    "studioId": 19,
+    "slug": "path-network-accessibility",
+    "name": "Path network accessibility"
+  },
+  {
+    "id": "19.27",
+    "studioId": 19,
+    "slug": "roof-drainage-catchments",
+    "name": "Roof drainage catchments"
+  },
+  {
+    "id": "19.28",
+    "studioId": 19,
+    "slug": "gridshell-relaxed-geometry",
+    "name": "Gridshell relaxed geometry"
+  },
+  {
+    "id": "19.29",
+    "studioId": 19,
+    "slug": "portal-frame-sway",
+    "name": "Portal frame sway"
+  },
+  {
+    "id": "19.31",
+    "studioId": 19,
+    "slug": "concrete-curing-temperature-profile",
+    "name": "Concrete curing temperature profile"
+  },
+  {
+    "id": "19.32",
+    "studioId": 19,
+    "slug": "space-syntax-connectivity",
+    "name": "Space syntax connectivity"
+  },
+  {
+    "id": "19.33",
+    "studioId": 19,
+    "slug": "facade-shadow-mask",
+    "name": "Facade shadow mask"
+  },
+  {
+    "id": "19.34",
+    "studioId": 19,
+    "slug": "origami-crease-pattern",
+    "name": "Origami crease pattern"
+  },
+  {
+    "id": "19.35",
+    "studioId": 19,
+    "slug": "seismic-base-isolation",
+    "name": "Seismic base isolation"
+  },
+  {
+    "id": "19.36",
+    "studioId": 19,
+    "slug": "stack-ventilation",
+    "name": "Stack ventilation"
+  },
+  {
+    "id": "19.37",
+    "studioId": 19,
+    "slug": "timber-beam-orientation-and-stiffness",
+    "name": "Timber beam orientation and stiffness"
+  },
+  {
+    "id": "19.38",
+    "studioId": 19,
+    "slug": "circulation-area-allocation",
+    "name": "Circulation area allocation"
+  },
+  {
+    "id": "19.39",
+    "studioId": 19,
+    "slug": "building-orientation-on-a-slope",
+    "name": "Building orientation on a slope"
+  },
+  {
+    "id": "19.40",
+    "studioId": 19,
+    "slug": "voronoi-facade-panelization",
+    "name": "Voronoi facade panelization"
+  },
+  {
+    "id": "19.41",
+    "studioId": 19,
+    "slug": "suspension-cable-sag",
+    "name": "Suspension cable sag"
+  },
+  {
+    "id": "19.42",
+    "studioId": 19,
+    "slug": "cross-ventilation-openings",
+    "name": "Cross ventilation openings"
+  },
+  {
+    "id": "19.43",
+    "studioId": 19,
+    "slug": "panel-expansion-joints",
+    "name": "Panel expansion joints"
+  },
+  {
+    "id": "19.44",
+    "studioId": 19,
+    "slug": "core-to-perimeter-distance",
+    "name": "Core-to-perimeter distance"
+  },
+  {
+    "id": "19.45",
+    "studioId": 19,
+    "slug": "perspective-section-projection",
+    "name": "Perspective section projection"
+  },
+  {
+    "id": "19.46",
+    "studioId": 19,
+    "slug": "ruled-surface-cladding",
+    "name": "Ruled surface cladding"
+  },
+  {
+    "id": "19.47",
+    "studioId": 19,
+    "slug": "prestressed-member-stress-distribution",
+    "name": "Prestressed member stress distribution"
+  },
+  {
+    "id": "19.48",
+    "studioId": 19,
+    "slug": "thermal-mass-temperature-swing",
+    "name": "Thermal mass temperature swing"
+  },
+  {
+    "id": "19.49",
+    "studioId": 19,
+    "slug": "rain-screen-pressure-equalization",
+    "name": "Rain screen pressure equalization"
+  },
+  {
+    "id": "19.50",
+    "studioId": 19,
+    "slug": "room-adjacency-graph",
+    "name": "Room adjacency graph"
+  },
+  {
+    "id": "19.51",
+    "studioId": 19,
+    "slug": "modular-cladding-quantity-takeoff",
+    "name": "Modular cladding quantity takeoff"
+  },
+  {
+    "id": "19.52",
+    "studioId": 19,
+    "slug": "twisted-tower-massing",
+    "name": "Twisted tower massing"
+  },
+  {
+    "id": "19.53",
+    "studioId": 19,
+    "slug": "cantilever-vibration",
+    "name": "Cantilever vibration"
+  },
+  {
+    "id": "19.54",
+    "studioId": 19,
+    "slug": "urban-heat-island-section",
+    "name": "Urban heat island section"
+  },
+  {
+    "id": "19.55",
+    "studioId": 19,
+    "slug": "sound-transmission-mass-law",
+    "name": "Sound transmission mass law"
+  },
+  {
+    "id": "19.56",
+    "studioId": 19,
+    "slug": "courtyard-aspect-ratio",
+    "name": "Courtyard aspect ratio"
+  },
+  {
+    "id": "19.57",
+    "studioId": 19,
+    "slug": "site-stormwater-runoff",
+    "name": "Site stormwater runoff"
+  },
+  {
+    "id": "19.58",
+    "studioId": 19,
+    "slug": "double-curvature-and-panel-distortion",
+    "name": "Double curvature and panel distortion"
+  },
+  {
+    "id": "19.59",
+    "studioId": 19,
+    "slug": "masonry-arch-thrust-line",
+    "name": "Masonry arch thrust line"
+  },
+  {
+    "id": "19.60",
+    "studioId": 19,
+    "slug": "green-roof-rainwater-retention",
+    "name": "Green roof rainwater retention"
+  },
+  {
+    "id": "cross.5",
+    "studioId": 5,
+    "slug": "design-a-spectroscope-for-stellar-light",
+    "name": "Design a Spectroscope for Stellar Light"
+  },
+  {
+    "id": "cross.6",
+    "studioId": 6,
+    "slug": "orbit-transfer-and-propellant-budget",
+    "name": "Orbit Transfer and Propellant Budget"
+  },
+  {
+    "id": "cross.7",
+    "studioId": 7,
+    "slug": "seismic-response-of-a-building",
+    "name": "Seismic Response of a Building"
+  },
+  {
+    "id": "cross.8",
+    "studioId": 8,
+    "slug": "habitat-restoration-and-flood-storage",
+    "name": "Habitat Restoration and Flood Storage"
+  },
+  {
+    "id": "cross.9",
+    "studioId": 9,
+    "slug": "wind-loads-on-an-urban-block",
+    "name": "Wind Loads on an Urban Block"
+  },
+  {
+    "id": "cross.11",
+    "studioId": 11,
+    "slug": "build-a-view-dependent-installation",
+    "name": "Build a View-Dependent Installation"
+  },
+  {
+    "id": "cross.12",
+    "studioId": 12,
+    "slug": "synchronize-relativistic-navigation-clocks",
+    "name": "Synchronize Relativistic Navigation Clocks"
+  },
+  {
+    "id": "cross.13",
+    "studioId": 13,
+    "slug": "map-geodesics-across-curved-surfaces",
+    "name": "Map Geodesics Across Curved Surfaces"
+  },
+  {
+    "id": "cross.14",
+    "studioId": 14,
+    "slug": "oxygen-delivery-during-exercise",
+    "name": "Oxygen Delivery During Exercise"
+  },
+  {
+    "id": "cross.16",
+    "studioId": 16,
+    "slug": "autonomous-float-survey-planning",
+    "name": "Autonomous Float Survey Planning"
+  },
+  {
+    "id": "cross.17",
+    "studioId": 17,
+    "slug": "classify-variable-star-light-curves",
+    "name": "Classify Variable Star Light Curves"
+  },
+  {
+    "id": "cross.18",
+    "studioId": 18,
+    "slug": "compare-coastal-wave-mitigation-layouts",
+    "name": "Compare Coastal Wave Mitigation Layouts"
+  },
+  {
+    "id": "cross.20",
+    "studioId": 13,
+    "slug": "fit-scientific-models-to-synthetic-observations",
+    "name": "Fit Scientific Models to Synthetic Observations"
+  }
+]

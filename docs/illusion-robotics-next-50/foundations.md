@@ -1,0 +1,17 @@
+# Robotics foundations
+
+| Lab | Learner activity and view | Check in the model |
+| --- | --- | --- |
+| 16.5 Occupancy Mapping | Rotate a rangefinder across a grid, change scan density, then match free and occupied evidence to the hidden floor plan. | Beam crossings lower log-odds, the first wall return raises them, and cells with no evidence keep probability 0.5. |
+| 16.6 Kalman Localization | Drag the landmark fix past a wheel prediction and adjust each uncertainty on a three-level position track. | The posterior lies between both estimates. Its variance is lower than either input variance. |
+| 16.7 Trajectory Planning | Scrub a cart along a fixed bent route and switch the time law. The speed and acceleration strips use the same cursor. | All laws reach the same endpoints at the same time. The quintic has zero progress speed and acceleration at both ends. |
+| 16.8 Grasp Stability | Move the gold center of mass between the pinch jaws. Each jaw has its own force arrow and friction capacity gauge. | At the center, the jaws share the load equally. Moving the weight toward a jaw raises its required friction while keeping the total load fixed. |
+| 16.9 Sensor Fusion | Separate the sonar and optical likelihoods, then widen one and read their precision weights beneath the fused estimate. | Equal uncertainty gives equal weights. Making a sensor noisier reduces its weight. |
+| 16.13 Joint friction compensation | Scrub through a reversing joint beside compensated and uncompensated trials of the same motion. | At zero feedforward, the two response traces coincide. Both use the same friction level and desired trajectory. |
+| 16.17 Mecanum wheel mixing | Command a sideways slide and yaw on a four-wheel platform. Lower the rate limit and compare requested with delivered wheel bars. | A pure forward command gives four equal rates. Limiting a wheel scales all four rates together. |
+| 16.19 State feedback pole placement | Move the poles from a complex pair to the negative real axis. Compare the resulting step response. | Negative real parts produce a stable model. The damping ratio of one places a repeated pole on the real axis. |
+| 16.20 Point cloud outlier rejection | Select an individual laser return, inspect its nearest neighbors, and raise the cutoff on a sorted-distance strip. | At fixed neighborhood size, raising the cutoff cannot increase the number of rejected points. |
+| 16.23 Omnidirectional drive | Pivot a body translation arrow on a triangular chassis. Compare the three tangential wheel arrows with the predicted world track. | Pure yaw adds the same rate to each wheel. Pure translation has wheel rates that sum to zero. |
+| 16.24 Rapidly exploring random trees | Scrub a fixed random sequence to grow an obstacle-avoiding tree. Change extension length, goal bias, or seed. | Accepted edges never intersect the obstacle. The highlighted route joins the start and goal once a valid connection is found. |
+| 16.25 LQR cart position | Tune state and effort costs and inspect the moving cart alongside the acceleration trace. | Increasing the effort weight at fixed state weights reduces the initial push. |
+| 16.26 ICP rigid registration | Advance a rigid alignment step by step, reveal nearest-point matches, and compare against the initial pose. | Each iteration leaves the nearest-neighbor RMS residual unchanged or reduces it. A small residual does not guarantee the true alignment. |

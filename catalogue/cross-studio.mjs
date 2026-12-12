@@ -1,0 +1,22 @@
+export const crossStudio = [
+ [1,'Measure Oscillator Drift','Compare numerical energy drift and phase error across fixed-step integrators.'],
+ [2,'Molecular Motion and Temperature','Compare kinetic energy distributions with aggregate temperature in an equilibrium gas model.'],
+ [3,'Build a Feedback-Controlled Transmission','Link a gear ratio, motor torque curve and a feedback controller into a simple drive model.'],
+ [4,'Trace a Watershed Contaminant Pulse','Compare transport and spreading in a synthetic flow field on a digitized watershed outline.'],
+ [5,'Design a Spectroscope for Stellar Light','Select grating geometry and resolution, then resolve lines in a synthetic stellar spectrum.'],
+ [6,'Orbit Transfer and Propellant Budget','Connect ideal orbital transfers with a stage mass budget and compare the resulting costs.'],
+ [7,'Seismic Response of a Building','Pass a synthetic ground acceleration through idealized structural oscillators of different periods.'],
+ [8,'Habitat Restoration and Flood Storage','Compare water storage and vegetation recovery across alternative conceptual wetland layouts.'],
+ [9,'Wind Loads on an Urban Block','Apply reference wind profiles to schematic urban forms and compare normalized pressure patterns.'],
+ [10,'Compare Auditorium Sound Fields','Explore the effects of dimensions and surface absorption on room modes and reverberation.'],
+ [11,'Build a View-Dependent Installation','Adjust a set of separated objects so their projections align at a selected viewpoint.'],
+ [12,'Synchronize Relativistic Navigation Clocks','Compare simplified velocity and gravitational timing contributions to a clock offset budget.'],
+ [13,'Map Geodesics Across Curved Surfaces','Construct geodesic paths on mathematical surfaces and compare them with projected map routes.'],
+ [14,'Oxygen Delivery During Exercise','Link an illustrative ventilation model, oxygen saturation curve and tissue demand.'],
+ [15,'Polarization as a Quantum Measurement','Compare classical polarization intensities with single-photon outcome probabilities in a shared optical layout.'],
+ [16,'Autonomous Float Survey Planning','Plan routes through a simulated current field with adjustable observation and energy objectives.'],
+ [17,'Classify Variable Star Light Curves','Generate labeled synthetic light curves, train a simple classifier and inspect confusion across period ranges.'],
+ [18,'Compare Coastal Wave Mitigation Layouts','Test how schematic breakwater layouts change modeled wave exposure along a synthetic shore.'],
+ [19,'Daylight and Indoor Heat Tradeoffs','Link shading geometry, illuminance and simplified solar heat-gain estimates across seasons.'],
+ [13,'Fit Scientific Models to Synthetic Observations','Generate noisy synthetic data, fit competing curve families and compare parameter error and residuals.']
+];

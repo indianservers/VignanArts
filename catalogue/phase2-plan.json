@@ -1,0 +1,323 @@
+{
+  "PHY": [
+    {
+      "category": "Mechanics and motion",
+      "experiments": [
+        "Simple Pendulum",
+        "Projectile Motion",
+        "Uniform Linear Motion",
+        "Uniformly Accelerated Motion",
+        "Free Fall",
+        "Inclined Plane",
+        "Newton's First Law",
+        "Newton's Second Law",
+        "Newton's Third Law",
+        "Relative Motion"
+      ]
+    },
+    {
+      "category": "Forces, momentum and collisions",
+      "experiments": [
+        "Static and Kinetic Friction",
+        "Air Resistance and Terminal Velocity",
+        "Elastic Collision in One Dimension",
+        "Inelastic Collision in One Dimension",
+        "Two-Dimensional Collision Laboratory",
+        "Conservation of Momentum",
+        "Newton's Cradle",
+        "Impulse and Force-Time Graph",
+        "Center of Mass",
+        "Atwood Machine and Pulley System"
+      ]
+    },
+    {
+      "category": "Rotational dynamics",
+      "experiments": [
+        "Uniform Circular Motion",
+        "Centripetal Force",
+        "Angular Velocity and Acceleration",
+        "Moment of Inertia",
+        "Conservation of Angular Momentum",
+        "Torque and Lever Arm",
+        "Rolling Without Slipping",
+        "Rotational Kinetic Energy",
+        "Gyroscope and Precession",
+        "Stability and Tipping of Objects"
+      ]
+    },
+    {
+      "category": "Oscillations and mechanical waves",
+      "experiments": [
+        "Spring-Mass Oscillator",
+        "Simple Harmonic Motion",
+        "Damped Oscillation",
+        "Driven Oscillator",
+        "Mechanical Resonance",
+        "Coupled Pendulums",
+        "Double Pendulum",
+        "Transverse Wave",
+        "Longitudinal Wave",
+        "Standing Mechanical Waves"
+      ]
+    },
+    {
+      "category": "Gravitation",
+      "experiments": [
+        "Newton's Universal Gravitation",
+        "Gravitational Field Lines",
+        "Gravitational Potential",
+        "Escape Velocity",
+        "Circular Satellite Orbit",
+        "Elliptical Satellite Orbit",
+        "Kepler's First Law",
+        "Kepler's Second Law",
+        "Kepler's Third Law",
+        "Two-Body Gravitational Motion"
+      ]
+    },
+    {
+      "category": "Electricity and electrostatics",
+      "experiments": [
+        "Coulomb's Law",
+        "Electric Field of a Point Charge",
+        "Electric Dipole",
+        "Electric Field Superposition",
+        "Electric Potential and Equipotential Lines",
+        "Charged Particle in an Electric Field",
+        "Parallel Plate Capacitor",
+        "Capacitance and Dielectrics",
+        "Capacitor Charging and Discharging",
+        "Electrostatic Shielding"
+      ]
+    },
+    {
+      "category": "Magnetism and electromagnetism",
+      "experiments": [
+        "Magnetic Field of a Bar Magnet",
+        "Magnetic Field of a Current-Carrying Wire",
+        "Magnetic Field of a Circular Current Loop",
+        "Solenoid Magnetic Field",
+        "Lorentz Force",
+        "Charged Particle in a Uniform Magnetic Field",
+        "Charged Particle in Combined Electric and Magnetic Fields",
+        "Electromagnetic Induction",
+        "Faraday's and Lenz's Laws",
+        "Electromagnetic Wave Visualization"
+      ]
+    },
+    {
+      "category": "Electrical circuits",
+      "experiments": [
+        "Ohm's Law",
+        "Series Resistance",
+        "Parallel Resistance",
+        "Kirchhoff's Current Law",
+        "Kirchhoff's Voltage Law",
+        "RC Circuit",
+        "RL Circuit",
+        "RLC Resonance",
+        "AC Voltage and Current",
+        "Ideal Transformer"
+      ]
+    },
+    {
+      "category": "Thermodynamics",
+      "experiments": [
+        "Ideal Gas Law",
+        "Boyle's Law",
+        "Charles's Law",
+        "Pressure-Temperature Relationship",
+        "Kinetic Theory of Gases",
+        "Maxwell-Boltzmann Speed Distribution",
+        "Thermal Conduction",
+        "Thermal Convection",
+        "Blackbody Radiation",
+        "Carnot Heat Engine"
+      ]
+    },
+    {
+      "category": "Modern physics",
+      "experiments": [
+        "Photoelectric Effect",
+        "de Broglie Wavelength",
+        "Electron Diffraction",
+        "Bohr Atomic Model",
+        "Hydrogen Energy Transitions",
+        "Radioactive Decay",
+        "Half-Life and Statistical Decay",
+        "Mass-Energy Equivalence",
+        "Quantum Tunneling Demonstration",
+        "Stern-Gerlach Experiment"
+      ]
+    }
+  ],
+  "OPT": [
+    {
+      "category": "Reflection and mirrors",
+      "experiments": [
+        "Law of Reflection",
+        "Plane Mirror Image Formation",
+        "Two Angled Mirrors",
+        "Multiple Reflections",
+        "Concave Mirror Ray Diagram",
+        "Convex Mirror Ray Diagram",
+        "Spherical Mirror Equation",
+        "Mirror Magnification",
+        "Parabolic Mirror Focusing",
+        "Interactive Mirror Maze"
+      ]
+    },
+    {
+      "category": "Refraction and dispersion",
+      "experiments": [
+        "Snell's Law",
+        "Refraction Through a Glass Slab",
+        "Apparent Depth",
+        "Total Internal Reflection",
+        "Critical Angle",
+        "Optical Fiber Transmission",
+        "Prism Dispersion",
+        "Prism Minimum Deviation",
+        "Rainbow Formation in Water Droplets",
+        "Atmospheric Refraction and Mirage"
+      ]
+    },
+    {
+      "category": "Lenses and image formation",
+      "experiments": [
+        "Convex Lens",
+        "Concave Lens",
+        "Thin-Lens Equation",
+        "Real and Virtual Images",
+        "Lens Magnification",
+        "Lens Combination",
+        "Focal Length Measurement",
+        "Spherical Aberration",
+        "Chromatic Aberration",
+        "Achromatic Doublet Demonstration"
+      ]
+    },
+    {
+      "category": "Wave optics and interference",
+      "experiments": [
+        "Young's Double-Slit Experiment",
+        "Single-Slit Diffraction",
+        "Multiple-Slit Interference",
+        "Diffraction Grating",
+        "Michelson Interferometer",
+        "Mach-Zehnder Interferometer",
+        "Newton's Rings",
+        "Thin-Film Interference",
+        "Coherence and Phase Difference",
+        "Fresnel and Fraunhofer Diffraction Comparison"
+      ]
+    },
+    {
+      "category": "Polarization and color science",
+      "experiments": [
+        "Linear Polarization",
+        "Circular Polarization",
+        "Elliptical Polarization",
+        "Malus's Law",
+        "Brewster's Angle",
+        "Crossed Polarizers",
+        "Wave Plates",
+        "Additive RGB Color Mixing",
+        "Subtractive Color Mixing",
+        "Rayleigh Scattering"
+      ]
+    },
+    {
+      "category": "Optical instruments",
+      "experiments": [
+        "Human Eye Optical Model",
+        "Myopia and Corrective Lenses",
+        "Hyperopia and Corrective Lenses",
+        "Magnifying Glass",
+        "Compound Microscope",
+        "Refracting Telescope",
+        "Reflecting Telescope",
+        "Camera and Aperture",
+        "Pinhole Camera",
+        "Spectrometer"
+      ]
+    }
+  ],
+  "REL": [
+    {
+      "category": "Special relativity",
+      "experiments": [
+        "Special Relativity Time Dilation",
+        "Lorentz Factor Explorer",
+        "Length Contraction",
+        "Relativity of Simultaneity",
+        "Lorentz Transformation",
+        "Relativistic Velocity Addition",
+        "Light Clock",
+        "Einstein Train Thought Experiment",
+        "Twin Paradox",
+        "Muon Lifetime Demonstration"
+      ]
+    },
+    {
+      "category": "Spacetime diagrams and causality",
+      "experiments": [
+        "Light Cone Visualizer",
+        "Minkowski Diagram",
+        "Timelike Intervals",
+        "Spacelike Intervals",
+        "Null Intervals",
+        "Worldline Editor",
+        "Proper-Time Calculator",
+        "Causal Event Relationships",
+        "Relativistic Doppler Effect",
+        "Relativistic Aberration of Light"
+      ]
+    },
+    {
+      "category": "Relativistic energy and momentum",
+      "experiments": [
+        "Relativistic Momentum",
+        "Relativistic Kinetic Energy",
+        "Rest Energy",
+        "Energy-Momentum Relationship",
+        "Four-Momentum Visualization",
+        "Relativistic Particle Collision",
+        "Constant Proper Acceleration",
+        "Relativistic Rocket Kinematics",
+        "Relativistic Travel-Time Comparison",
+        "Classical vs Relativistic Mechanics"
+      ]
+    },
+    {
+      "category": "General relativity and gravity",
+      "experiments": [
+        "Equivalence Principle",
+        "Gravitational Time Dilation",
+        "Gravitational Redshift",
+        "Schwarzschild Radius",
+        "Schwarzschild Geometry",
+        "Curvature of Spacetime",
+        "Mercury Perihelion Precession",
+        "Deflection of Light by Gravity",
+        "Einstein Ring",
+        "Gravitational Lensing"
+      ]
+    },
+    {
+      "category": "Black holes and advanced spacetime",
+      "experiments": [
+        "Event Horizon Explorer",
+        "Photon Sphere",
+        "Innermost Stable Circular Orbit",
+        "Black Hole Shadow",
+        "Schwarzschild Light-Ray Geodesics",
+        "Black Hole Tidal Forces",
+        "Gravitational Waves",
+        "Binary Inspiral Educational Model",
+        "Wormhole Geometry Explorer",
+        "Penrose Conformal Diagram"
+      ]
+    }
+  ]
+}

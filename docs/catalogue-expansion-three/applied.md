@@ -1,0 +1,12 @@
+# Applied models
+
+| Experiment | Learner action and visual evidence | Learning check |
+| --- | --- | --- |
+| 16.85 Quintic motion endpoint matching | Scrub the progress of two gantries on parallel tracks. The cursor marks acceleration in both moves. | At both endpoints the quintic matches rest in position, speed, and acceleration. The cubic still has nonzero acceleration. |
+| 16.86 Robot sensor-frame alignment from motion | Rotate the gold vectors toward the cyan vectors and watch residuals shorten. Add noise and try the fitted angle. | With zero noise, the fitted angle returns all four vectors to their original directions and lengths. |
+| 17.85 Mixup training example interpolation | Drag a synthetic example along the segment connecting two anchors. Its stacked target follows the same weights. | At the midpoint the target is equally split between classes, even after the anchor span or angle changes. |
+| 17.86 Medoid and centroid under an outlier | Pull a pink point out of the cluster and compare the moving centroid with the member connected to all other samples. | The medoid is one of the observations and its sum of distances is minimal among the available candidates. |
+| 18.65 Surface and internal long-wave race | Adjust the layer interface and compare pulse travel using one shared time and distance scale. | Changing the layer split changes the internal speed. With constant total depth, the surface speed stays fixed. [MIT two-layer mode notes](https://ocw.mit.edu/courses/res-12-001-topics-in-fluid-dynamics-fall-2024/mitres_12_001_f24_essay3_pt2.pdf#page=32) |
+| 18.66 Gas equilibration of a mixed layer | Drag the depth boundary while the column and time trace show relaxation of dissolved gas. | Doubling the mixed-layer depth doubles the equilibration half-time and keeps the initial flux unchanged. |
+| 19.65 Roof ponding feedback | Adjust feedback gain and step through each water-load estimate on a roof section. | The repeated updates approach a stable limit for gain below one and grow without bound in the linear model at and above one. |
+| 19.66 Stagger-tuned acoustic ceiling cavities | Compare the two necks in a 3D cutaway, then detune the banks and inspect their combined frequency response. | Identical cavities produce a coincident peak. Staggering equal-area banks spreads their normalized dissipation response and reduces its maximum. [UNSW Helmholtz resonance analysis](https://www.phys.unsw.edu.au/jw/Helmholtz.html) |

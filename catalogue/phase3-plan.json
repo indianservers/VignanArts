@@ -1,0 +1,323 @@
+{
+  "CHEM": [
+    {
+      "category": "Atomic structure and periodic table",
+      "experiments": [
+        "Interactive Periodic Table",
+        "Atomic Structure Explorer",
+        "Proton, Neutron and Electron Builder",
+        "Isotopes and Atomic Mass",
+        "Electron Configuration",
+        "Aufbau Principle",
+        "Hund's Rule",
+        "Pauli Exclusion Principle",
+        "Periodic Property Trends",
+        "Ion Formation and Charge"
+      ]
+    },
+    {
+      "category": "Chemical bonding and molecular geometry",
+      "experiments": [
+        "Ionic Bond Formation",
+        "Covalent Bond Formation",
+        "Coordinate Covalent Bonding",
+        "Metallic Bonding",
+        "Lewis Structure Builder",
+        "VSEPR Molecular Geometry",
+        "Bond Polarity",
+        "Molecular Polarity",
+        "Hydrogen Bonding",
+        "Intermolecular Forces"
+      ]
+    },
+    {
+      "category": "Molecular visualization",
+      "experiments": [
+        "3D Molecule Viewer",
+        "Molecular Structure Builder",
+        "Ball-and-Stick Models",
+        "Space-Filling Molecular Models",
+        "Molecular Bond Angles",
+        "Molecular Torsion Angles",
+        "Structural Isomerism",
+        "Geometrical Isomerism",
+        "Optical Isomerism and Chirality",
+        "Molecular Conformations"
+      ]
+    },
+    {
+      "category": "Atomic and molecular orbitals",
+      "experiments": [
+        "Hydrogen 1s Orbital",
+        "Hydrogen 2s Orbital",
+        "Hydrogen 2p Orbitals",
+        "Hydrogen 3d Orbitals",
+        "Radial Probability Distribution",
+        "Orbital Nodes",
+        "Sigma and Pi Bonding",
+        "Bonding and Antibonding Orbitals",
+        "Hybridization Models",
+        "Molecular Orbital Energy Diagrams"
+      ]
+    },
+    {
+      "category": "Chemical reactions and stoichiometry",
+      "experiments": [
+        "Chemical Equation Balancer",
+        "Conservation of Mass",
+        "Mole Concept",
+        "Avogadro's Number Visualization",
+        "Reactant and Product Ratios",
+        "Limiting Reactant",
+        "Excess Reactant",
+        "Theoretical Yield",
+        "Percentage Yield",
+        "Reaction Classification"
+      ]
+    },
+    {
+      "category": "Chemical kinetics and equilibrium",
+      "experiments": [
+        "Reaction Rate Explorer",
+        "First-Order Reaction Kinetics",
+        "Second-Order Reaction Kinetics",
+        "Temperature and Reaction Rate",
+        "Arrhenius Equation",
+        "Activation Energy",
+        "Catalyst and Energy Profile",
+        "Dynamic Chemical Equilibrium",
+        "Le Chatelier's Principle",
+        "Equilibrium Constant"
+      ]
+    },
+    {
+      "category": "Solutions, acids and bases",
+      "experiments": [
+        "Solution Concentration",
+        "Molarity Calculator and Visualizer",
+        "Dilution Simulator",
+        "Solubility and Saturation",
+        "Electrolyte Dissociation",
+        "pH Scale Explorer",
+        "Strong Acid–Strong Base Model",
+        "Weak Acid Dissociation",
+        "Buffer Solution Model",
+        "Acid–Base Titration Curve"
+      ]
+    },
+    {
+      "category": "Materials, crystals and thermochemistry",
+      "experiments": [
+        "Simple Cubic Crystal",
+        "Body-Centered Cubic Crystal",
+        "Face-Centered Cubic Crystal",
+        "Hexagonal Close-Packed Structure",
+        "Sodium Chloride Crystal Lattice",
+        "Diamond and Graphite Structures",
+        "Crystal Packing Efficiency",
+        "Exothermic and Endothermic Reactions",
+        "Hess's Law",
+        "Chemical Energy and Enthalpy"
+      ]
+    }
+  ],
+  "BIO": [
+    {
+      "category": "Cell biology",
+      "experiments": [
+        "Interactive Animal Cell",
+        "Interactive Plant Cell",
+        "Prokaryotic Cell Explorer",
+        "Cell Membrane Structure",
+        "Nucleus and Chromatin",
+        "Mitochondria and Cellular Energy",
+        "Chloroplast Structure",
+        "Ribosomes and Protein Production",
+        "Endoplasmic Reticulum",
+        "Golgi Apparatus and Vesicle Transport"
+      ]
+    },
+    {
+      "category": "Cellular processes",
+      "experiments": [
+        "Diffusion",
+        "Osmosis",
+        "Facilitated Diffusion",
+        "Active Transport",
+        "Endocytosis and Exocytosis",
+        "Cellular Respiration",
+        "Photosynthesis",
+        "Cell Cycle",
+        "Mitosis",
+        "Meiosis"
+      ]
+    },
+    {
+      "category": "DNA and molecular genetics",
+      "experiments": [
+        "DNA Double Helix",
+        "DNA Base-Pairing",
+        "DNA Replication",
+        "RNA Structure",
+        "Transcription",
+        "Translation",
+        "Codon Explorer",
+        "Protein Sequence Formation",
+        "Genetic Mutation Visualizer",
+        "Chromosome Structure"
+      ]
+    },
+    {
+      "category": "Inheritance and evolution",
+      "experiments": [
+        "Mendelian Monohybrid Cross",
+        "Mendelian Dihybrid Cross",
+        "Punnett Square Builder",
+        "Incomplete Dominance",
+        "Codominance",
+        "Sex-Linked Inheritance Model",
+        "Hardy-Weinberg Equilibrium",
+        "Genetic Drift",
+        "Natural Selection Simulator",
+        "Mutation and Population Evolution"
+      ]
+    },
+    {
+      "category": "Human anatomy",
+      "experiments": [
+        "Human Skeleton Explorer",
+        "Major Muscle Groups",
+        "Human Heart Anatomy",
+        "Human Lung Anatomy",
+        "Digestive System",
+        "Human Brain Regions",
+        "Kidney Anatomy",
+        "Human Eye Anatomy",
+        "Human Ear Anatomy",
+        "Skin Structure"
+      ]
+    },
+    {
+      "category": "Human physiology",
+      "experiments": [
+        "Heartbeat and Cardiac Cycle",
+        "Pulmonary and Systemic Circulation",
+        "Blood Flow Through Vessels",
+        "Breathing Mechanics",
+        "Gas Exchange in the Lungs",
+        "Digestion and Nutrient Absorption",
+        "Kidney Filtration Concept",
+        "Neuron Action Potential",
+        "Synaptic Signal Transmission",
+        "Muscle Contraction"
+      ]
+    },
+    {
+      "category": "Microbiology and immunology",
+      "experiments": [
+        "Bacterial Structure",
+        "Bacterial Population Growth",
+        "Binary Fission",
+        "Virus Structure Explorer",
+        "Viral Replication Concept",
+        "Fungal Cell Structure",
+        "Innate Immune Response",
+        "Adaptive Immune Response",
+        "Antibody and Antigen Binding",
+        "Vaccination and Immune Memory Concept"
+      ]
+    },
+    {
+      "category": "Plant biology and biological systems",
+      "experiments": [
+        "Seed Germination",
+        "Root Structure and Growth",
+        "Plant Stem Transport",
+        "Leaf Anatomy",
+        "Stomatal Function",
+        "Transpiration",
+        "Phototropism",
+        "Plant Life Cycle",
+        "Flower Structure and Pollination",
+        "Plant Water Transport"
+      ]
+    }
+  ],
+  "QTM": [
+    {
+      "category": "Quantum fundamentals",
+      "experiments": [
+        "Bloch Sphere",
+        "Classical Bit vs Quantum Bit",
+        "Qubit State Representation",
+        "Quantum Probability Amplitudes",
+        "State Normalization",
+        "Quantum Superposition",
+        "Relative Phase",
+        "Global Phase",
+        "Quantum Measurement",
+        "Measurement Basis Explorer"
+      ]
+    },
+    {
+      "category": "Single-qubit gates",
+      "experiments": [
+        "Single-Qubit Gate Simulator",
+        "Pauli X Gate",
+        "Pauli Y Gate",
+        "Pauli Z Gate",
+        "Hadamard Gate",
+        "S Phase Gate",
+        "T Phase Gate",
+        "Rx Rotation Gate",
+        "Ry Rotation Gate",
+        "Rz Rotation Gate"
+      ]
+    },
+    {
+      "category": "Multi-qubit systems and entanglement",
+      "experiments": [
+        "Two-Qubit State Explorer",
+        "Tensor Product of Qubits",
+        "Controlled-NOT Gate",
+        "Controlled-Z Gate",
+        "SWAP Gate",
+        "Toffoli Gate",
+        "Bell State Generator",
+        "Bell State Measurement",
+        "Entanglement vs Classical Correlation",
+        "CHSH Bell Inequality Demonstration"
+      ]
+    },
+    {
+      "category": "Quantum mechanics and wave functions",
+      "experiments": [
+        "Quantum Wave Function Explorer",
+        "Probability Density",
+        "Particle in a One-Dimensional Box",
+        "Quantum Harmonic Oscillator",
+        "Wave Packet Propagation",
+        "Quantum Tunneling",
+        "Quantum Double-Slit Interference",
+        "Heisenberg Uncertainty Principle",
+        "Energy Eigenstates",
+        "Quantum State Superposition in a Potential Well"
+      ]
+    },
+    {
+      "category": "Quantum circuits and algorithms",
+      "experiments": [
+        "Interactive Quantum Circuit Builder",
+        "Quantum Interference Circuit",
+        "Quantum Teleportation",
+        "Superdense Coding",
+        "Deutsch Algorithm",
+        "Deutsch-Jozsa Algorithm",
+        "Bernstein-Vazirani Algorithm",
+        "Grover Search Algorithm",
+        "Quantum Fourier Transform",
+        "Shor's Algorithm — Small Educational Example"
+      ]
+    }
+  ]
+}

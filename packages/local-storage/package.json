@@ -1,0 +1,5 @@
+{
+  "name": "@aimer/local-storage",
+  "private": true,
+  "type": "module"
+}

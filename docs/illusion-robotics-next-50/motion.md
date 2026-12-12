@@ -1,0 +1,17 @@
+# Workspace limits, stability, and motion
+
+| Lab | Activity and visualization | Evidence |
+| --- | --- | --- |
+| 16.45 Robot arm collision envelope | Drag the fixture in the plan, jog the arm, and compare link checking with tool-only checking. Orbit the same capsule geometry. | The default pose collides when its links are checked, although its tool is clear. |
+| 16.46 SCARA reach map | Drag the target across the annular reach boundary, flip the elbow branch, and lower the tool in a cutaway. | Radius limits are 0.25 m and 0.95 m. The vertical motion preserves both. |
+| 16.47 Self-balancing cart | Tilt and release the pole. Compare feedback with open loop using the cart rail and an angle–rate phase portrait. | The upright, stationary case stays upright. With the default disturbance, the feedback run lasts longer than the open-loop run. |
+| 16.48 Potential-field local minima | Change the gap between two repulsive hills and compare centerline and offset starts on a color field with gradient arrows. | The default centerline path reaches a near-zero gradient well away from the goal. |
+| 16.49 Cascade control loops | Adjust the inner bandwidth and outer gain independently. Inspect speed demand alongside actuator response and position. | Inner time constant equals the reciprocal of bandwidth. Position overshoot rises as the inner response becomes slow relative to the outer demand. |
+| 16.51 Axis backlash and repeatability | Scrub a reversal and compare the encoder and carriage pointers. Trace their hysteresis loop at the same indicated position. | A complete flank-to-flank reversal with the default 0.20 mm play yields a 0.20 mm difference between opposite approaches to zero. |
+| 16.52 Delta parallel manipulator | Change the target height and offset. Orbit the suspended platform and inspect individual leg constraints. | A centered feasible pose yields three identical arm angles and three 0.69 m forearms. |
+| 16.53 Hexapod tripod gait | Scrub the phase wheel and switch to a lifted-leg cutaway. Lower duty factor to see when the support polygon disappears. | With duty factor 0.50, one tripod is in stance throughout the modeled cycle. |
+| 16.54 Dynamic window braking | Drag a fixture across the fan of stopping arcs. Change yaw rate and braking deceleration, and inspect the selected arc. | Reachability and stopping clearance are evaluated separately. On a straight path, 1 m/s with 0.5 m/s² braking requires 1 m. |
+| 16.55 Torque saturation | Drive a flywheel above the torque limit and watch the input–output trace flatten. Adjust inertia or apply load. | With a 1 N·m limit, 0.20 kg·m² inertia and zero load, acceleration is bounded by 5 rad/s². |
+| 16.56 Inertial orientation integration | Turn a virtual sensor and compare the true and estimated cubes. Set the true sensor stationary to isolate yaw bias. | A 0.5°/s yaw bias produces 10° error in 20 s when the reference stays stationary. |
+| 16.58 Five-bar planar robot | Move the shared endpoint and choose an elbow branch on each side. Reveal the two sets of circle intersections. | Valid configurations preserve both 0.50 m distal link lengths. If either side has no intersection, the closed chain cannot reach the target. |
+| 16.59 Waypoint following with pure pursuit | Scrub the vehicle through a corner and compare its path with a longer lookahead. The current target and vehicle heading appear in the plan. | A forward target has zero lateral offset and therefore zero curvature. A 0.25 m lateral offset at 1 m range yields 0.5 m⁻¹ curvature. |

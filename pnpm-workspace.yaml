@@ -1,0 +1,4 @@
+packages:
+  - portal
+  - studios/*
+  - packages/*

@@ -1,0 +1,325 @@
+[
+  {
+    "id": 1,
+    "slug": "physics-studio",
+    "name": "Physics Studio",
+    "color": "#8b5cf6",
+    "icon": "Orbit",
+    "description": "Explore motion, forces, energy and fields.",
+    "domains": [
+      "Mechanics",
+      "Fields",
+      "Thermodynamics"
+    ],
+    "phase": 2,
+    "target": 100,
+    "group": "Fundamental Sciences",
+    "port": 5701
+  },
+  {
+    "id": 2,
+    "slug": "chemistry-studio",
+    "name": "Chemistry Studio",
+    "color": "#0fbea2",
+    "icon": "FlaskConical",
+    "description": "Explore atoms, molecules and chemical interactions.",
+    "domains": [
+      "Elements",
+      "Molecules",
+      "Reactions"
+    ],
+    "phase": 3,
+    "target": 80,
+    "group": "Fundamental Sciences",
+    "port": 5702
+  },
+  {
+    "id": 3,
+    "slug": "mechanical-studio",
+    "name": "Mechanical Studio",
+    "color": "#ec9a42",
+    "icon": "Cog",
+    "description": "Design and analyze machines in motion.",
+    "domains": [
+      "Transmissions",
+      "Mechanisms",
+      "Materials"
+    ],
+    "phase": 4,
+    "target": 100,
+    "group": "Engineering & Technology",
+    "port": 5703
+  },
+  {
+    "id": 4,
+    "slug": "fluid-studio",
+    "name": "Fluid Studio",
+    "color": "#20b9f3",
+    "icon": "Waves",
+    "description": "Trace the motion of liquids and gases.",
+    "domains": [
+      "Waves",
+      "Flow Fields",
+      "Aerodynamics"
+    ],
+    "phase": 5,
+    "target": 60,
+    "group": "Fundamental Sciences",
+    "port": 5704
+  },
+  {
+    "id": 5,
+    "slug": "light-studio",
+    "name": "Light Studio",
+    "color": "#f975c7",
+    "icon": "Triangle",
+    "description": "Follow light through lenses, prisms and interfaces.",
+    "domains": [
+      "Geometric Optics",
+      "Spectra",
+      "Wave Optics"
+    ],
+    "phase": 2,
+    "target": 60,
+    "group": "Fundamental Sciences",
+    "port": 5705
+  },
+  {
+    "id": 6,
+    "slug": "cosmic-studio",
+    "name": "Cosmic Studio",
+    "color": "#bd83ff",
+    "icon": "Telescope",
+    "description": "Explore orbits, gravity and the night sky.",
+    "domains": [
+      "Solar Systems",
+      "Gravity",
+      "Stars"
+    ],
+    "phase": 6,
+    "target": 80,
+    "group": "Advanced Scientific Exploration",
+    "port": 5706
+  },
+  {
+    "id": 7,
+    "slug": "earth-studio",
+    "name": "Earth Studio",
+    "color": "#ed8654",
+    "icon": "Mountain",
+    "description": "Look inside Earth and see how its surface changes.",
+    "domains": [
+      "Earth Interior",
+      "Tectonics",
+      "Geology"
+    ],
+    "phase": 6,
+    "target": 60,
+    "group": "Earth & Environmental Sciences",
+    "port": 5707
+  },
+  {
+    "id": 8,
+    "slug": "ecosystem-studio",
+    "name": "Ecosystem Studio",
+    "color": "#44bd79",
+    "icon": "Leaf",
+    "description": "Study the relationships that shape living systems.",
+    "domains": [
+      "Populations",
+      "Food Webs",
+      "Habitats"
+    ],
+    "phase": 6,
+    "target": 60,
+    "group": "Earth & Environmental Sciences",
+    "port": 5708
+  },
+  {
+    "id": 9,
+    "slug": "weather-studio",
+    "name": "Weather Studio",
+    "color": "#4dbff8",
+    "icon": "CloudLightning",
+    "description": "Investigate the forces that move the atmosphere.",
+    "domains": [
+      "Clouds",
+      "Storms",
+      "Climate"
+    ],
+    "phase": 5,
+    "target": 60,
+    "group": "Earth & Environmental Sciences",
+    "port": 5709
+  },
+  {
+    "id": 10,
+    "slug": "music-studio",
+    "name": "Music Studio",
+    "color": "#d86ff9",
+    "icon": "AudioLines",
+    "description": "Hear the mathematics of sound and rhythm.",
+    "domains": [
+      "Waveforms",
+      "Rhythm",
+      "Acoustics"
+    ],
+    "phase": 7,
+    "target": 80,
+    "group": "Mathematics & Creative Sciences",
+    "port": 5710
+  },
+  {
+    "id": 11,
+    "slug": "illusion-studio",
+    "name": "Illusion Studio",
+    "color": "#bddb48",
+    "icon": "Shapes",
+    "description": "Explore the geometry and psychology of perception.",
+    "domains": [
+      "Perception",
+      "Perspective",
+      "Patterns"
+    ],
+    "phase": 7,
+    "target": 100,
+    "group": "Mathematics & Creative Sciences",
+    "port": 5711
+  },
+  {
+    "id": 12,
+    "slug": "spacetime-studio",
+    "name": "Spacetime Studio",
+    "color": "#688dfb",
+    "icon": "Timer",
+    "description": "Explore time, causality and reference frames.",
+    "domains": [
+      "Relativity",
+      "Causality",
+      "Gravity"
+    ],
+    "phase": 2,
+    "target": 50,
+    "group": "Advanced Scientific Exploration",
+    "port": 5712
+  },
+  {
+    "id": 13,
+    "slug": "mathematics-studio",
+    "name": "Mathematics Studio",
+    "color": "#9569f9",
+    "icon": "Pi",
+    "description": "Make mathematical relationships visible.",
+    "domains": [
+      "Curves",
+      "Geometry",
+      "Number Theory"
+    ],
+    "phase": 8,
+    "target": 80,
+    "group": "Mathematics & Creative Sciences",
+    "port": 5713
+  },
+  {
+    "id": 14,
+    "slug": "biology-studio",
+    "name": "Biology Studio",
+    "color": "#4cd5a7",
+    "icon": "Dna",
+    "description": "Explore cells, inheritance and living structures.",
+    "domains": [
+      "Cells",
+      "Genetics",
+      "Physiology"
+    ],
+    "phase": 3,
+    "target": 80,
+    "group": "Fundamental Sciences",
+    "port": 5714
+  },
+  {
+    "id": 15,
+    "slug": "quantum-studio",
+    "name": "Quantum Studio",
+    "color": "#37d8ff",
+    "icon": "Atom",
+    "description": "Explore qubit states, measurement and interference.",
+    "domains": [
+      "Qubits",
+      "Gates",
+      "Quantum Models"
+    ],
+    "phase": 3,
+    "target": 50,
+    "group": "Advanced Scientific Exploration",
+    "port": 5715
+  },
+  {
+    "id": 16,
+    "slug": "robotics-studio",
+    "name": "Robotics Studio",
+    "color": "#ffab60",
+    "icon": "Bot",
+    "description": "Build intuition for robot motion and planning.",
+    "domains": [
+      "Kinematics",
+      "Planning",
+      "Control"
+    ],
+    "phase": 4,
+    "target": 80,
+    "group": "Engineering & Technology",
+    "port": 5716
+  },
+  {
+    "id": 17,
+    "slug": "ai-studio",
+    "name": "AI Studio",
+    "color": "#aa7aff",
+    "icon": "Network",
+    "description": "See how models transform data and learn.",
+    "domains": [
+      "Neural Networks",
+      "Classification",
+      "Learning"
+    ],
+    "phase": 8,
+    "target": 80,
+    "group": "Engineering & Technology",
+    "port": 5717
+  },
+  {
+    "id": 18,
+    "slug": "ocean-studio",
+    "name": "Ocean Studio",
+    "color": "#36d1db",
+    "icon": "ShipWheel",
+    "description": "Explore waves, currents and marine processes.",
+    "domains": [
+      "Waves",
+      "Currents",
+      "Ocean Systems"
+    ],
+    "phase": 5,
+    "target": 60,
+    "group": "Earth & Environmental Sciences",
+    "port": 5718
+  },
+  {
+    "id": 19,
+    "slug": "architecture-studio",
+    "name": "Architecture Studio",
+    "color": "#dfae6f",
+    "icon": "Building2",
+    "description": "Explore architectural form and structural response.",
+    "domains": [
+      "Design",
+      "Structures",
+      "Materials"
+    ],
+    "phase": 4,
+    "target": 60,
+    "group": "Engineering & Technology",
+    "port": 5719
+  }
+]

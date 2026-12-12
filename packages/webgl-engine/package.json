@@ -1,0 +1,5 @@
+{
+  "name": "@aimer/webgl-engine",
+  "private": true,
+  "type": "module"
+}

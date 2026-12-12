@@ -1,0 +1,5 @@
+{
+  "name": "@aimer/experiment-registry",
+  "private": true,
+  "type": "module"
+}

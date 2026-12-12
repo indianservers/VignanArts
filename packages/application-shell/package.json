@@ -1,0 +1,5 @@
+{
+  "name": "@aimer/application-shell",
+  "private": true,
+  "type": "module"
+}

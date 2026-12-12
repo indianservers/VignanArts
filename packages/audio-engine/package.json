@@ -1,0 +1,5 @@
+{
+  "name": "@aimer/audio-engine",
+  "private": true,
+  "type": "module"
+}

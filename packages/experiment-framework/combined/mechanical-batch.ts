@@ -1,0 +1,22 @@
+import {mechanical} from './mechanical';
+import {D,L,M,P,S,cyan,gold,lab,model,response,type Point} from './tools';
+
+lab(mechanical,'Bearing Loads',response([P('Load distance from left bearing',0,1,.01,.36,'m'),P('Radial load',0,8000,50,2200,'N')],String.raw`R_B=Fx/L`,'A static radial point load acts between simple supports on a 1 m span. The right reaction follows from moment balance.','m','Right bearing reaction','N',([,f],x)=>f*x));
+lab(mechanical,'Fatigue Cycles',response([P('Alternating stress',40,250,1,125,'MPa'),P('Reference stress at 100,000 cycles',100,300,1,190,'MPa'),P('Stress-life exponent',-0.15,-0.05,.005,-.09)],String.raw`N=10^5(\sigma_a/\sigma_{\rm ref})^{1/b}`,'A hypothetical Basquin curve for fully reversed loading. Life is an extrapolated model parameter, with no endurance plateau or material certification.','MPa','Modeled cycles to failure','cycles',([,s,b],x)=>1e5*(x/s)**(1/b)));
+lab(mechanical,'Bolt preload and joint separation',response([P('External tensile load',0,30,.1,8,'kN'),P('Preload',1,25,.1,12,'kN'),P('Bolt share before separation',.05,.65,.01,.23)],String.raw`F_{\rm clamp}=\max(0,F_i-(1-C)P)`,'The preloaded joint has constant effective stiffness up to first separation. The graph shows residual clamping force for an ideal concentric load.','kN','Residual clamping load','kN',([,preload,share],x)=>Math.max(0,preload-(1-share)*x)));
+lab(mechanical,'Shaft runout measurement',model([P('Eccentricity',0,120,1,44,'µm'),P('Probe phase',0,360,1,0,'°')],String.raw`d(\theta)=e\cos(\theta+\phi),\quad TIR=2e`,'A round eccentric shaft produces an ideal sinusoidal indicator reading. Roundness error and probe misalignment are outside the model.',([e,p],t)=>{
+ const at=(angle:number)=>e*Math.cos((angle+p)*Math.PI/180),a=t*90%360;
+ const trace=S('Relative probe displacement (µm)',360,at);
+ const project=([x,y]:Point):Point=>[-.85+1.7*x/360,y/155];
+ return {lines:[L(trace.points.map(project),cyan),L([[-.85,0],[.85,0]],gold,1)],dots:[D(...project([a,at(a)]))],metrics:[M('Reading',at(a),'µm'),M('Total indicated runout',2*e,'µm')],data:[trace]};
+}));
+lab(mechanical,'Critical shaft speed',response([P('Effective support stiffness',10,800,5,160,'kN/m'),P('Effective rotor mass',.5,50,.5,12,'kg')],String.raw`n_c=\frac{60}{2\pi}\sqrt{k/m}`,'Undamped one-degree-of-freedom lateral rotor model. It illustrates the first resonance under synchronous excitation.','kN/m','Ideal critical speed','rpm',([,m],k)=>60/(2*Math.PI)*Math.sqrt(1000*k/m)));
+lab(mechanical,'True stress and strain',response([P('Engineering strain',0,.6,.005,.2),P('Engineering stress at sampled point',20,600,5,240,'MPa')],String.raw`\sigma_t=\sigma_e(1+\epsilon_e),\quad\epsilon_t=\ln(1+\epsilon_e)`,'Convert engineering stress to true stress assuming uniform deformation and constant volume. The chosen engineering stress stays fixed across the curve.','fraction','True stress','MPa',([,s],x)=>s*(1+x)));
+lab(mechanical,'Diesel cycle cutoff ratio',response([P('Cutoff ratio',1.05,3,.05,1.8),P('Compression ratio',10,25,.5,17),P('Heat-capacity ratio',1.25,1.5,.01,1.4)],String.raw`\eta=1-r^{1-\gamma}\frac{\rho^\gamma-1}{\gamma(\rho-1)}`,'Constant-property air-standard Diesel cycle with idealized constant-pressure heat addition. Efficiency is a dimensionless model result.','ratio','Thermal efficiency','%',([,r,g],rho)=>100*(1-r**(1-g)*(rho**g-1)/(g*(rho-1)))));
+lab(mechanical,'Gear backlash adjustment',response([P('Tangential backlash',0,.65,.005,.15,'mm'),P('Pitch radius',8,100,.5,30,'mm')],String.raw`\Delta\theta=j/r`,'Small-angle rotational free play corresponding to tangential clearance at the specified pitch radius.','mm','Angular free play','°',([,r],x)=>x/r*180/Math.PI));
+lab(mechanical,'Otto cycle pressure trace',model([P('Compression ratio',5,16,.1,9),P('Heat addition pressure multiplier',1.1,4,.05,2.7),P('Heat-capacity ratio',1.24,1.5,.01,1.4)],String.raw`PV^\gamma=\mathrm{const.},\quad V_2/V_1=1/r`,'The ideal air-standard Otto cycle uses two isentropes and two constant-volume heat-transfer steps. Pressure and volume are normalized by state 1.',([r,q,g])=>{
+ const compression=S('Compression',1,v=>v**-g,1/r).points.reverse();
+ const expansion=S('Expansion',1,v=>q*v**-g,1/r).points;
+ const points=compression.concat(expansion,[[1,1]]);
+ return {lines:[L(points.map(([v,p])=>[-.81+1.62*v,.73*Math.log(p)/Math.log(q*r**g)-.36]),cyan,3)],dots:[],metrics:[M('Peak pressure ratio',q*r**g),M('Air-standard efficiency',100*(1-r**(1-g)),'%')],data:[{label:'Normalized pressure vs normalized volume',points}]};
+}));

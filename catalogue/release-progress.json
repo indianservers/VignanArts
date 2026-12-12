@@ -1,0 +1,1164 @@
+{
+  "schema": 1,
+  "phases": [
+    9,
+    10
+  ],
+  "status": "local release candidate",
+  "productionReady": false,
+  "publiclyDeployed": false,
+  "planned": 1400,
+  "available": 0,
+  "beta": 770,
+  "experimental": 0,
+  "upcoming": 630,
+  "builderRoutes": 42,
+  "staticStage": "C:\\Indian Servers\\Vignan Arts\\artifacts\\static-release\\055b08f2a7a4",
+  "verification": {
+    "builds": 20,
+    "unitTests": 714,
+    "failedUnitTests": 0,
+    "onlineRoutes": 1442,
+    "offlineWorkingRoutes": 812,
+    "dashboardViewportChecks": 160,
+    "staticGuides": 770,
+    "browserFailures": [],
+    "knownDependencyVulnerabilities": 0,
+    "independentMathematicsBuild": "passed",
+    "visualReferenceReview": "partial match"
+  },
+  "studios": [
+    {
+      "studio": "Physics Studio",
+      "slug": "physics-studio",
+      "planned": 101,
+      "studioTarget": 100,
+      "available": 0,
+      "beta": 101,
+      "experimental": 0,
+      "upcoming": 0,
+      "builders": 4,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 105,
+        "issues": 0,
+        "staticGuides": 101,
+        "routeReadyMs": {
+          "median": 43,
+          "p95": 182
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/physics-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 105
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Chemistry Studio",
+      "slug": "chemistry-studio",
+      "planned": 81,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 81,
+      "experimental": 0,
+      "upcoming": 0,
+      "builders": 4,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 85,
+        "issues": 0,
+        "staticGuides": 81,
+        "routeReadyMs": {
+          "median": 40,
+          "p95": 94
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/chemistry-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 85
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Mechanical Studio",
+      "slug": "mechanical-studio",
+      "planned": 101,
+      "studioTarget": 100,
+      "available": 0,
+      "beta": 101,
+      "experimental": 0,
+      "upcoming": 0,
+      "builders": 2,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 103,
+        "issues": 0,
+        "staticGuides": 101,
+        "routeReadyMs": {
+          "median": 43,
+          "p95": 74
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/mechanical-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 103
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Fluid Studio",
+      "slug": "fluid-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 61,
+      "experimental": 0,
+      "upcoming": 0,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 61,
+        "routeReadyMs": {
+          "median": 42,
+          "p95": 76
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/fluid-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 62
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Light Studio",
+      "slug": "light-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 60,
+      "experimental": 0,
+      "upcoming": 1,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 60,
+        "routeReadyMs": {
+          "median": 38,
+          "p95": 86
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/light-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 61
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Cosmic Studio",
+      "slug": "cosmic-studio",
+      "planned": 81,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 8,
+      "experimental": 0,
+      "upcoming": 73,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 82,
+        "issues": 0,
+        "staticGuides": 8,
+        "routeReadyMs": {
+          "median": 18,
+          "p95": 44
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/cosmic-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 9
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Earth Studio",
+      "slug": "earth-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 8,
+      "experimental": 0,
+      "upcoming": 53,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 8,
+        "routeReadyMs": {
+          "median": 19,
+          "p95": 55
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/earth-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 9
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Ecosystem Studio",
+      "slug": "ecosystem-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 8,
+      "experimental": 0,
+      "upcoming": 53,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 8,
+        "routeReadyMs": {
+          "median": 21,
+          "p95": 103
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/ecosystem-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 9
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Weather Studio",
+      "slug": "weather-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 8,
+      "experimental": 0,
+      "upcoming": 53,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 8,
+        "routeReadyMs": {
+          "median": 17,
+          "p95": 45
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/weather-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 9
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Music Studio",
+      "slug": "music-studio",
+      "planned": 81,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 14,
+      "experimental": 0,
+      "upcoming": 67,
+      "builders": 3,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 84,
+        "issues": 0,
+        "staticGuides": 14,
+        "routeReadyMs": {
+          "median": 19,
+          "p95": 77
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/music-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 17
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Illusion Studio",
+      "slug": "illusion-studio",
+      "planned": 101,
+      "studioTarget": 100,
+      "available": 0,
+      "beta": 10,
+      "experimental": 0,
+      "upcoming": 91,
+      "builders": 3,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 104,
+        "issues": 0,
+        "staticGuides": 10,
+        "routeReadyMs": {
+          "median": 20,
+          "p95": 70
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/illusion-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 13
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Spacetime Studio",
+      "slug": "spacetime-studio",
+      "planned": 51,
+      "studioTarget": 50,
+      "available": 0,
+      "beta": 50,
+      "experimental": 0,
+      "upcoming": 1,
+      "builders": 2,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 53,
+        "issues": 0,
+        "staticGuides": 50,
+        "routeReadyMs": {
+          "median": 44,
+          "p95": 121
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/spacetime-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 52
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Mathematics Studio",
+      "slug": "mathematics-studio",
+      "planned": 82,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 80,
+      "experimental": 0,
+      "upcoming": 2,
+      "builders": 2,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 84,
+        "issues": 0,
+        "staticGuides": 80,
+        "routeReadyMs": {
+          "median": 299,
+          "p95": 894
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/mathematics-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 82
+      },
+      "catalogueExportCapabilities": [
+        "JSON",
+        "PNG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Biology Studio",
+      "slug": "biology-studio",
+      "planned": 81,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 80,
+      "experimental": 0,
+      "upcoming": 1,
+      "builders": 5,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 86,
+        "issues": 0,
+        "staticGuides": 80,
+        "routeReadyMs": {
+          "median": 36,
+          "p95": 84
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/biology-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 85
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Quantum Studio",
+      "slug": "quantum-studio",
+      "planned": 51,
+      "studioTarget": 50,
+      "available": 0,
+      "beta": 51,
+      "experimental": 0,
+      "upcoming": 0,
+      "builders": 3,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 54,
+        "issues": 0,
+        "staticGuides": 51,
+        "routeReadyMs": {
+          "median": 39,
+          "p95": 99
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/quantum-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 54
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Robotics Studio",
+      "slug": "robotics-studio",
+      "planned": 81,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 20,
+      "experimental": 0,
+      "upcoming": 61,
+      "builders": 2,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 83,
+        "issues": 0,
+        "staticGuides": 20,
+        "routeReadyMs": {
+          "median": 26,
+          "p95": 58
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/robotics-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 22
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "AI Studio",
+      "slug": "ai-studio",
+      "planned": 81,
+      "studioTarget": 80,
+      "available": 0,
+      "beta": 11,
+      "experimental": 0,
+      "upcoming": 70,
+      "builders": 4,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 85,
+        "issues": 0,
+        "staticGuides": 11,
+        "routeReadyMs": {
+          "median": 17,
+          "p95": 121
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/ai-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 15
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Ocean Studio",
+      "slug": "ocean-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 8,
+      "experimental": 0,
+      "upcoming": 53,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 8,
+        "routeReadyMs": {
+          "median": 14,
+          "p95": 36
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/ocean-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 9
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    },
+    {
+      "studio": "Architecture Studio",
+      "slug": "architecture-studio",
+      "planned": 61,
+      "studioTarget": 60,
+      "available": 0,
+      "beta": 10,
+      "experimental": 0,
+      "upcoming": 51,
+      "builders": 1,
+      "build": "passed",
+      "testResults": {
+        "onlineRoutes": 62,
+        "issues": 0,
+        "staticGuides": 10,
+        "routeReadyMs": {
+          "median": 16,
+          "p95": 41
+        }
+      },
+      "mobile": {
+        "dashboardViewportChecks": 8,
+        "playwrightWidths": [
+          320,
+          360,
+          390,
+          430,
+          768,
+          1024,
+          1440,
+          1920
+        ],
+        "screenshot": "artifacts/release-browser/architecture-studio-mobile.png"
+      },
+      "offline": {
+        "workingRoutesVerified": 11
+      },
+      "catalogueExportCapabilities": [
+        "CSV",
+        "JSON",
+        "PNG",
+        "SVG"
+      ],
+      "outstandingIssues": [
+        "Unimplemented catalogue entries",
+        "Mockup and real-device acceptance remain open"
+      ]
+    }
+  ],
+  "batches": {
+    "9A": "partial",
+    "9B": "partial",
+    "9C": "partial",
+    "9D": "partial",
+    "9E": "partial",
+    "10A": "full catalogue route audit passed",
+    "10B": "numerical checks passed; model-by-model scientific review remains open",
+    "10C": "reference review completed; refinement remains open",
+    "10D": "dashboard widths passed; device testing remains open",
+    "10E": "local guides and offline passed; production and accessibility validation remain open",
+    "10F": "local checks and static packaging passed"
+  },
+  "continuation": [
+    {
+      "studio": "chemistry-studio",
+      "verifiedIds": [
+        "cross.2"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    },
+    {
+      "studio": "mechanical-studio",
+      "verifiedIds": [
+        "3.8",
+        "3.9",
+        "3.15",
+        "3.17",
+        "3.20",
+        "3.21",
+        "3.24",
+        "3.25",
+        "3.16"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    },
+    {
+      "studio": "mechanical-studio",
+      "verifiedIds": [
+        "3.27",
+        "3.29",
+        "3.30",
+        "3.32",
+        "3.35",
+        "3.46",
+        "3.48",
+        "3.61",
+        "3.63",
+        "3.65",
+        "3.67"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    },
+    {
+      "studio": "mechanical-studio",
+      "batch": "statics",
+      "verifiedIds": [
+        "3.37",
+        "3.38",
+        "3.39",
+        "3.40",
+        "3.44",
+        "3.47",
+        "3.51",
+        "3.53",
+        "3.54",
+        "3.56",
+        "3.57",
+        "3.60",
+        "3.62",
+        "3.64",
+        "3.69",
+        "3.70",
+        "3.71",
+        "3.77",
+        "3.78",
+        "3.79",
+        "3.80",
+        "3.84",
+        "3.85",
+        "3.86",
+        "3.87",
+        "3.88",
+        "3.93",
+        "3.95",
+        "3.96",
+        "3.97",
+        "3.99"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    },
+    {
+      "studio": "mechanical-studio",
+      "batch": "dynamics",
+      "verifiedIds": [
+        "3.10",
+        "3.26",
+        "3.28",
+        "3.33",
+        "3.34",
+        "3.36",
+        "3.41",
+        "3.42",
+        "3.43",
+        "3.49",
+        "3.52",
+        "3.58",
+        "3.66",
+        "3.68",
+        "3.72",
+        "3.73",
+        "3.74",
+        "3.75",
+        "3.76",
+        "3.81",
+        "3.82",
+        "3.83",
+        "3.89",
+        "3.92",
+        "3.94",
+        "3.98",
+        "3.100",
+        "cross.3"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    },
+    {
+      "studio": "fluid-studio",
+      "batch": "fluid-hydraulics",
+      "verifiedIds": [
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.14",
+        "4.16",
+        "4.17",
+        "4.18",
+        "4.20",
+        "4.21",
+        "4.22",
+        "4.26",
+        "4.28",
+        "4.32",
+        "4.34",
+        "4.36",
+        "4.37",
+        "4.38",
+        "4.39",
+        "4.40",
+        "4.44",
+        "4.45",
+        "4.46",
+        "4.51",
+        "4.52",
+        "4.56",
+        "4.57",
+        "4.58"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    },
+    {
+      "studio": "fluid-studio",
+      "batch": "fluid-dynamics",
+      "verifiedIds": [
+        "4.4",
+        "4.5",
+        "4.9",
+        "4.11",
+        "4.13",
+        "4.19",
+        "4.25",
+        "4.27",
+        "4.29",
+        "4.31",
+        "4.33",
+        "4.35",
+        "4.41",
+        "4.42",
+        "4.43",
+        "4.47",
+        "4.48",
+        "4.49",
+        "4.50",
+        "4.53",
+        "4.54",
+        "4.55",
+        "4.60",
+        "4.59",
+        "cross.4"
+      ],
+      "mobile": true,
+      "offline": true,
+      "csv": true
+    }
+  ],
+  "remainingWork": "docs/KNOWN-LIMITATIONS.md",
+  "checksums": {
+    "catalogue/experiments.json": "fedf84799b0b99941a964d25b0cc57f55637b987ce88bb86062243dc9d4e407a",
+    "catalogue/builders.json": "7704e2cd687db93c217fe84d4bd8eba499d479aeda4ea4eac44b27a3a4e3ec60",
+    "packages/application-shell/toolkit.tsx": "45ab82fff2a5c79d8ba088949bcefc9b0bd1e45f7340aa7be3ec09f3b4c6fbdb",
+    "packages/experiment-framework/release-cross.ts": "2fdd0d9f32512d19f9d811ef5ac43a27317585268e84d9942db3488ba1e9d025",
+    "packages/experiment-framework/release-config.ts": "3099cea9fcb344ae231aeaa918ef23953ce9cbb128bf7969858953184430f1c8",
+    "packages/experiment-framework/combined/mechanical-batch.ts": "f71d4585c7616c05476e91d9abed7481c10f46bd32dcea4af30e1f511070a45c",
+    "packages/experiment-framework/combined/mechanical-batch-2.ts": "313e826c2355edf2002dfd7f04a138fbfc478296b9d34d8301dfce55f5a265c1",
+    "packages/experiment-framework/combined/mechanical-statics.ts": "51b3567982ff8fc7a42c99466007cd3b5fcf7d29f75634beedc408cd63962f82",
+    "packages/experiment-framework/combined/mechanical-dynamics.ts": "5e3bce920e734cef0499ad412515a163f973f535104dda06d402f845499a247f",
+    "packages/experiment-framework/combined/fluid-hydraulics.ts": "d7a1b7c1897b4a122b91236b802153c7105343a9344da120417e3d5c33a2b15a",
+    "packages/experiment-framework/combined/fluid-dynamics.ts": "458955becdd746317e1345f50bd6e059cf05f7b5fae552015f1999b0f69d9d4b",
+    "packages/experiment-framework/combined/fluid-panel.ts": "1b120d18ec26f4541b78418a7757dcb4e9fd1b3d2ff5fece7b9776039fa4c9eb",
+    "scripts/educational-pages.ts": "8b7eeef1bc2d1ce61a76596f548cbe29e8f8b383fe333d15d346d2e1ed99c155",
+    "scripts/vite.ts": "a83a07ca3d3c73a7914713ebf43a34f87a296ad1ab633196e90c680881b19e96",
+    "tests/release-browser.mjs": "a2da3086d930e8c552d5638d4b70f0949a0910d743e1a274b5e7ff6156b452ba",
+    "tests/mechanical-completion-browser.mjs": "b8966364ed6cee70279b702a177aaa0fc297c9d4ebede990a4f35b907f441260",
+    "artifacts/release-browser/results.json": "60e58752794732bf228df561d0adbaeea32911933c3c70a8b841c6881d689cf7"
+  }
+}
